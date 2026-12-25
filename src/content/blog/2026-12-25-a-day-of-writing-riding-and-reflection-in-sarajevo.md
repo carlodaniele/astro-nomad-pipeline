@@ -1,7 +1,7 @@
 ---
 title: "A Day of Writing, Riding, and Reflection in Sarajevo"
 description: "Follow my journey in Sarajevo balancing technical work on the MCP protocol, a relaxing stroll along the river, and local coffee stops."
-pubDate: 2026-12-25
+pubDate: 2026-07-01
 journey: "2026-balkans"
 tags: ["sarajevo", "motorcycle-travel", "travel-diary", "bosnia"]
 heroImage: "../../assets/blog/a-day-of-writing-riding-and-reflection-in-sarajevo-1.jpg"

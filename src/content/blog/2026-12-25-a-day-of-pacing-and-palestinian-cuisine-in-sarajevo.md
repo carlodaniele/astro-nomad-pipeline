@@ -20,11 +20,11 @@ The afternoon was dedicated to a long walk along the river of Sarajevo on the Al
 
 ![A Day of Pacing and Palestinian Cuisine in Sarajevo](../../assets/blog/a-day-of-pacing-and-palestinian-cuisine-in-sarajevo-3.jpg)
 
+![A Day of Pacing and Palestinian Cuisine in Sarajevo](../../assets/blog/a-day-of-pacing-and-palestinian-cuisine-in-sarajevo-4.jpg)
+
 ## Dinner at the Palestinian Restaurant
 
 Later, I went to eat at a Palestinian restaurant called Nafa. There, I ate hummus, which was very, very spiced, and also tabbouleh, which is a very special salad. I noted the ingredients of this type of salad because it is interesting to know, featuring flavors that are very strong, very different from the ones I am used to.
-
-![A Day of Pacing and Palestinian Cuisine in Sarajevo](../../assets/blog/a-day-of-pacing-and-palestinian-cuisine-in-sarajevo-4.jpg)
 
 ![A Day of Pacing and Palestinian Cuisine in Sarajevo](../../assets/blog/a-day-of-pacing-and-palestinian-cuisine-in-sarajevo-5.jpg)
 
