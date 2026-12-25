@@ -1,0 +1,23 @@
+---
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import BookChapter from '../../layouts/BookChapter.astro';
+
+export async function getStaticPaths() {
+	const chapters = await getCollection('mechanics');
+	return chapters
+		.filter((chapter) => !chapter.data.draft)
+		.map((chapter) => ({
+			params: { slug: chapter.id },
+			props: chapter,
+		}));
+}
+
+type Props = CollectionEntry<'mechanics'>;
+
+const chapter = Astro.props;
+const { Content } = await render(chapter);
+---
+
+<BookChapter {...chapter.data}>
+	<Content />
+</BookChapter>

@@ -1,0 +1,54 @@
+---
+import { getCollection } from 'astro:content';
+import BaseHead from '../../../components/BaseHead.astro';
+import Footer from '../../../components/Footer.astro';
+import Header from '../../../components/Header.astro';
+import { SITE_TITLE } from '../../../consts';
+
+const chapters = (await getCollection('mechanics'))
+	.filter((chapter) => !chapter.data.draft)
+	.sort((a, b) => a.data.chapter - b.data.chapter);
+
+const parts = [...new Set(chapters.map((chapter) => chapter.data.part))].sort(
+	(a, b) => a - b,
+);
+---
+
+<!doctype html>
+<html lang="it">
+	<head>
+		<BaseHead
+			title={`La meccanica delle moto Adventure | ${SITE_TITLE}`}
+			description="Una guida alla meccanica, alla manutenzione e alla preparazione delle moto Adventure."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>La meccanica delle moto Adventure</h1>
+			<p>
+				Una guida per conoscere la propria motocicletta,
+				comprenderne il funzionamento e prepararla ad affrontare
+				viaggi e percorsi impegnativi.
+			</p>
+
+			{parts.map((part) => (
+				<section>
+					<h2>Parte {part}</h2>
+					<ol>
+						{chapters
+							.filter((chapter) => chapter.data.part === part)
+							.map((chapter) => (
+								<li>
+									<a href={`/mechanics/${chapter.id}/`}>
+										{chapter.data.title}
+									</a>
+								</li>
+							))}
+					</ol>
+				</section>
+			))}
+		</main>
+		<Footer />
+	</body>
+</html>
