@@ -1,7 +1,7 @@
 ---
 title: "Riding Solo to Sarajevo: A Morning Route Through Bosnia"
 description: "Join me on a solo motorcycle ride starting from Mostar toward Sarajevo along the Neretva River, exploring scenic roads, local bakeries, and the historic heart of the capital."
-pubDate: 2026-12-25
+pubDate: 2026-06-29
 journey: "2026-balkans"
 tags: ["motorcycle-travel", "sarajevo", "mostar", "bosnia-and-herzegovina", "solo-ride"]
 heroImage: "../../assets/blog/riding-solo-to-sarajevo-a-morning-route-through-bosnia-1.jpg"
@@ -13,15 +13,11 @@ My motorcycle journey continues this morning. I departed from Mostar around eigh
 
 Before reaching Sarajevo, I paused my ride to get some food at one of the local bakeries. While I cannot recall the exact name of the bakery or the local term used in the regional language, stopping for a quick bite provided a pleasant pause before continuing the journey. From there, I pressed on toward the capital.
 
-![A scenic view of the Neretva River along the route](https://images.unsplash.com/photo-1506744038136-46273834b3fb)
-
 ![Riding Solo to Sarajevo: A Morning Route Through Bosnia](../../assets/blog/riding-solo-to-sarajevo-a-morning-route-through-bosnia-2.jpg)
 
 ## Arrival in Sarajevo and Settling In
 
 Upon arriving in Sarajevo, I took possession of my studio apartment, located conveniently close to the Olympic Pool of Sarajevo. After getting settled, I secured a tram ride, paying a fare of just 2.2 Bosnian marks.
-
-![The Olympic Pool area near my studio apartment](https://images.unsplash.com/photo-1507525428034-b723cf961d3e)
 
 ![Riding Solo to Sarajevo: A Morning Route Through Bosnia](../../assets/blog/riding-solo-to-sarajevo-a-morning-route-through-bosnia-3.jpg)
 
@@ -29,15 +25,11 @@ Upon arriving in Sarajevo, I took possession of my studio apartment, located con
 
 With transportation sorted, I ventured into the historic center of Sarajevo. I spent time navigating the bustling streets filled with shops, small businesses, and crowds of tourists.
 
-![A view of the historic center and local architecture](https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05)
-
 ![Riding Solo to Sarajevo: A Morning Route Through Bosnia](../../assets/blog/riding-solo-to-sarajevo-a-morning-route-through-bosnia-4.jpg)
 
 ## Local Flavors and Final Thoughts
 
 After walking around the busy streets, I stopped at a nice bar to rest and grab a meal. I ordered a baklava and enjoyed a cup of Bosnian coffee, which comes with its own distinct and original preparation style. Later, I also stopped to eat some meat-filled pastries—whose exact name escapes me—accompanied by an ensalada and a bottle of water. That meal came to a total of four marks, bringing my dining expenses for the day to seven euros in total. Sarajevo has proven to be a wonderful discovery, and I am quite content to be here.
-
-![Traditional Bosnian coffee and sweets](https://images.unsplash.com/photo-1447752875215-b2761acb3c5d)
 
 ![Riding Solo to Sarajevo: A Morning Route Through Bosnia](../../assets/blog/riding-solo-to-sarajevo-a-morning-route-through-bosnia-5.jpg)
 
