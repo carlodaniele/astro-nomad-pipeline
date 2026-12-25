@@ -1,7 +1,7 @@
 ---
 title: "Riding Through History: Exploring the Imperial Grandeur of Split"
 description: "Join me on a motorcycle tour through the ancient Roman streets of Split, where historic palaces and modern travel considerations meet."
-pubDate: 2026-12-25
+pubDate: 2026-06-24
 journey: "2026-balkans"
 tags: ["split", "croatia", "motorcycle-travel", "historic-cities", "tour-guide"]
 heroImage: "../../assets/blog/riding-through-history-exploring-the-imperial-grandeur-of-split-1.jpg"
