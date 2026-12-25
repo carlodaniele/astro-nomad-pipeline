@@ -1,7 +1,7 @@
 ---
 title: "A Solo Motorcycle Journey to Mostar"
 description: "Follow my solo motorcycle ride on June 27th from Spalato to Mostar, featuring coastal routes, local dining, and evening explorations."
-pubDate: 2026-12-25
+pubDate: 2026-06-27
 journey: "2026-balkans"
 tags: ["motorcycle-travel", "mostar", "bosnia", "soloride", "balkan-road-trip"]
 heroImage: "../../assets/blog/a-solo-motorcycle-journey-to-mostar-1.jpg"
