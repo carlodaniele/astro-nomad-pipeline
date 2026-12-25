@@ -1,7 +1,7 @@
 ---
 title: "A Day Off the Bike in Sarajevo"
 description: "Taking a rest day from riding in Sarajevo to swim, handle application development, and plan upcoming museum visits."
-pubDate: 2026-12-25
+pubDate: 2026-06-29
 journey: "2026-balkans"
 tags: ["sarajevo", "rest-day", "motorcycle-trip", "travel-journal", "swimming"]
 heroImage: "../../assets/blog/a-day-off-the-bike-in-sarajevo-1.jpg"

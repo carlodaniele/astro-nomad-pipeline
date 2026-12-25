@@ -1,7 +1,7 @@
 ---
 title: "A Day of Pacing and Palestinian Cuisine in Sarajevo"
 description: "Follow my late June stop in Sarajevo, featuring an early morning swim, content planning, and a walk along the river."
-pubDate: 2026-12-25
+pubDate: 2026-06-30
 journey: "2026-balkans"
 heroImage: "../../assets/blog/a-day-of-pacing-and-palestinian-cuisine-in-sarajevo-1.jpg"
 ---
