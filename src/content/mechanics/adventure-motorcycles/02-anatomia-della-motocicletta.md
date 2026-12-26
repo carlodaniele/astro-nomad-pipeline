@@ -5,9 +5,9 @@ description: "Una guida per riconoscere i principali componenti di una moto Adve
 chapter: 2
 part: 1
 draft: false
+heroImage: ../../../assets/mechanics/chapter-2/chapter-2.jpeg
+heroImageAlt: "Un meccanico lavora sulla Yamaha Ténéré 700 in un'officina, con componenti e attrezzi intorno alla moto"
 ---
-
-# Anatomia della motocicletta
 
 Guardando una motocicletta Adventure dall'esterno si distinguono subito alcuni elementi: il motore, le ruote, il serbatoio, la sella, il manubrio e le sospensioni. Sono le parti più evidenti, quelle che contribuiscono a definirne l'aspetto e che il motociclista utilizza direttamente.
 

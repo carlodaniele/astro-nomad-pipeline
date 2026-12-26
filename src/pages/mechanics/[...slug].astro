@@ -1,6 +1,7 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import chapterOneHeroImage from '../../assets/mechanics/chapter-1/chapter-1.jpeg';
+import chapterTwoHeroImage from '../../assets/mechanics/chapter-2/chapter-2.jpeg';
 import BookChapter from '../../layouts/BookChapter.astro';
 
 export async function getStaticPaths() {
@@ -47,14 +48,22 @@ type Props = {
 const { chapter, previous, next } = Astro.props;
 const isFirstAdventureChapter =
 	chapter.id === 'adventure-motorcycles/01-evoluzione-moto-adventure';
+const isSecondAdventureChapter =
+	chapter.id === 'adventure-motorcycles/02-anatomia-della-motocicletta';
 const heroImage = chapter.data.heroImage ?? (
-	isFirstAdventureChapter ? chapterOneHeroImage : undefined
+	isFirstAdventureChapter
+		? chapterOneHeroImage
+		: isSecondAdventureChapter
+			? chapterTwoHeroImage
+			: undefined
 );
 const heroImageAlt =
 	chapter.data.heroImageAlt ??
 	(isFirstAdventureChapter
 		? 'Evoluzione delle moto Adventure, dalle prime motociclette da viaggio alla moderna Yamaha Ténéré 700'
-		: undefined);
+		: isSecondAdventureChapter
+			? 'Un meccanico lavora sulla Yamaha Ténéré 700 in un’officina, con componenti e attrezzi intorno alla moto'
+			: undefined);
 const { Content } = await render(chapter);
 ---
 
