@@ -1,5 +1,6 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
+import chapterOneHeroImage from '../../assets/mechanics/chapter-1/chapter-1.jpeg';
 import BookChapter from '../../layouts/BookChapter.astro';
 
 export async function getStaticPaths() {
@@ -44,9 +45,25 @@ type Props = {
 };
 
 const { chapter, previous, next } = Astro.props;
+const isFirstAdventureChapter =
+	chapter.id === 'adventure-motorcycles/01-evoluzione-moto-adventure';
+const heroImage = chapter.data.heroImage ?? (
+	isFirstAdventureChapter ? chapterOneHeroImage : undefined
+);
+const heroImageAlt =
+	chapter.data.heroImageAlt ??
+	(isFirstAdventureChapter
+		? 'Evoluzione delle moto Adventure, dalle prime motociclette da viaggio alla moderna Yamaha Ténéré 700'
+		: undefined);
 const { Content } = await render(chapter);
 ---
 
-<BookChapter {...chapter.data} previous={previous} next={next}>
+<BookChapter
+	{...chapter.data}
+	heroImage={heroImage}
+	heroImageAlt={heroImageAlt}
+	previous={previous}
+	next={next}
+>
 	<Content />
 </BookChapter>

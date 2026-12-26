@@ -7,12 +7,23 @@ interface Props {
 	imageAlt: string;
 	title: string;
 	description: string;
+	imagePosition?: string;
 }
 
-const { image, imageAlt, title, description } = Astro.props;
+const {
+	image,
+	imageAlt,
+	title,
+	description,
+	imagePosition = 'center 75%',
+} = Astro.props;
 ---
 
-<section class="page-hero" aria-label={title}>
+<section
+	class="page-hero"
+	aria-label={title}
+	style={`--page-hero-image-position:${imagePosition};`}
+>
 	<div class="page-hero-media">
 		<Image class="page-hero-image" src={image} alt={imageAlt} width={1800} height={900} loading="eager" />
 	</div>
@@ -47,7 +58,7 @@ const { image, imageAlt, title, description } = Astro.props;
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
-		object-position: center 75%;
+		object-position: var(--page-hero-image-position, center 75%);
 		border-radius: 0;
 	}
 	.page-hero-shade {

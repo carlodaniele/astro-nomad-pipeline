@@ -34,13 +34,16 @@ const mechanics = defineCollection({
 		base: './src/content/mechanics',
 		pattern: '**/*.md',
 	}),
-	schema: z.object({
-		title: z.string(),
-		description: z.string(),
-		chapter: z.number(),
-		part: z.number(),
-		draft: z.boolean().default(false),
-	}),
+	schema: ({ image }) =>
+		z.object({
+			title: z.string(),
+			description: z.string(),
+			chapter: z.number(),
+			part: z.number(),
+			draft: z.boolean().default(false),
+			heroImage: image().optional(),
+			heroImageAlt: z.string().optional(),
+		}),
 });
 
 export const collections = { blog, journeys, mechanics };

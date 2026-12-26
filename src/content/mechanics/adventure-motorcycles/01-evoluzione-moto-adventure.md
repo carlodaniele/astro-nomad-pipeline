@@ -4,9 +4,9 @@ description: "Dalle prime enduro stradali alle moderne bicilindriche Adventure: 
 chapter: 1
 part: 1
 draft: false
+heroImage: ../../../assets/mechanics/chapter-1/chapter-1.jpeg
+heroImageAlt: "Evoluzione delle moto Adventure, dalle prime motociclette da viaggio alla moderna Yamaha Ténéré 700"
 ---
-
-# L'evoluzione delle moto Adventure
 
 ## 1.1 Dalle motociclette da viaggio alle prime enduro stradali
 

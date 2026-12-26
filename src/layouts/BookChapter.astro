@@ -1,9 +1,11 @@
 
 ---
+import type { ImageMetadata } from 'astro';
 import BaseHead from '../components/BaseHead.astro';
 import AiDisclaimer from '../components/AiDisclaimer.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
+import PageHero from '../components/PageHero.astro';
 
 type ChapterLink = {
 	title: string;
@@ -15,21 +17,33 @@ type Props = {
 	description: string;
 	chapter: number;
 	part: number;
+	heroImage?: ImageMetadata;
+	heroImageAlt?: string;
 	previous?: ChapterLink;
 	next?: ChapterLink;
 };
 
-const { title, description, chapter, part, previous, next } = Astro.props;
+const {
+	title,
+	description,
+	chapter,
+	part,
+	heroImage,
+	heroImageAlt,
+	previous,
+	next,
+} = Astro.props;
 ---
 
 <html lang="it">
 	<head>
 		<BaseHead title={title} description={description} />
 		<style>
-			main {
-				width: calc(100% - 2em);
-				max-width: 100%;
+			main.chapter-main {
+				width: 100%;
+				max-width: none;
 				margin: 0;
+				padding: 0;
 			}
 			.prose {
 				width: 760px;
@@ -84,15 +98,28 @@ const { title, description, chapter, part, previous, next } = Astro.props;
 
 	<body>
 		<Header />
-		<main>
+		<main class="chapter-main">
+			{heroImage && (
+				<PageHero
+					image={heroImage}
+					imageAlt={heroImageAlt ?? ''}
+					title={title}
+					description={description}
+					imagePosition="center center"
+				>
+					Parte {part} · Capitolo {chapter}
+				</PageHero>
+			)}
 			<article class="prose">
-				<header class="chapter-header">
-					<div class="chapter-meta">
-						Parte {part} · Capitolo {chapter}
-					</div>
-					<h1>{title}</h1>
-					<p class="chapter-description">{description}</p>
-				</header>
+				{!heroImage && (
+					<header class="chapter-header">
+						<div class="chapter-meta">
+							Parte {part} · Capitolo {chapter}
+						</div>
+						<h1>{title}</h1>
+						<p class="chapter-description">{description}</p>
+					</header>
+				)}
 
 				<slot />
 
