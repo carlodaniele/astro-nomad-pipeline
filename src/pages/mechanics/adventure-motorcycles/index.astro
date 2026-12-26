@@ -7,7 +7,11 @@ import { SITE_TITLE } from '../../../consts';
 
 const chapters = (await getCollection('mechanics'))
 	.filter((chapter) => !chapter.data.draft)
-	.sort((a, b) => a.data.chapter - b.data.chapter);
+	.sort(
+		(a, b) =>
+			a.data.part - b.data.part ||
+			a.data.chapter - b.data.chapter,
+	);
 
 const parts = [...new Set(chapters.map((chapter) => chapter.data.part))].sort(
 	(a, b) => a - b,

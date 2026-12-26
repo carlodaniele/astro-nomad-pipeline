@@ -1,7 +1,7 @@
 ---
 title: "Riding the Kotor Serpentine: A Motorcycle Journey in Montenegro"
 description: "Join me on a solo motorcycle ride tackling the famous Kotor Serpentine and exploring the winding roads and coastal scenery of Montenegro."
-pubDate: 2026-12-26
+pubDate: 2026-07-18
 journey: "2026-balkans"
 tags: ["motorcycle-travel", "montenegro", "kotor-serpentine", "podgorica", "solo-riding", "bocches-of-cattaro"]
 heroImage: "../../assets/blog/riding-the-kotor-serpentine-a-motorcycle-journey-in-montenegro-1.jpg"

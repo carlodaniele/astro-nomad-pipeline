@@ -1,7 +1,7 @@
 ---
 title: "Riding Toward the Balkans: A Stop in Višegrad"
 description: "Follow my motorcycle journey from Sarajevo toward Serbia, featuring a scenic stop in Višegrad by the Drina River."
-pubDate: 2026-12-26
+pubDate: 2026-07-04
 journey: "2026-balkans"
 tags: ["motorcycle-trip", "visegrad", "bosnia-and-herzegovina", "serbia", "drina-river", "travel-blog"]
 heroImage: "../../assets/blog/riding-toward-the-balkans-a-stop-in-vi-egrad-1.jpg"

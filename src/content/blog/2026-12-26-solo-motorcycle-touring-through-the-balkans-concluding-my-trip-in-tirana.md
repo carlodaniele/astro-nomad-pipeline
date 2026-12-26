@@ -1,7 +1,7 @@
 ---
 title: "Solo Motorcycle Touring Through the Balkans: Concluding My Trip in Tirana"
 description: "Reflecting on a successful week of motorcycle touring in Tirana, Albania, capping off a month and a half of solo travel across the Balkans."
-pubDate: 2026-12-26
+pubDate: 2026-07-24
 journey: "2026-balkans"
 tags: ["motorcycle-travel", "albania", "tirana", "balkans", "solo-travel", "touring"]
 heroImage: "../../assets/blog/solo-motorcycle-touring-through-the-balkans-concluding-my-trip-in-tirana-1.jpg"

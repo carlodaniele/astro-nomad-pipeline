@@ -1,7 +1,7 @@
 ---
 title: "Exploring Belgrade: A Tour of the City"
 description: "Join Astro for a ride around Belgrade, exploring local monuments, swimming pools, and the city's sights."
-pubDate: 2026-12-26
+pubDate: 2026-07-09
 journey: "2026-balkans"
 tags: ["belgrade", "motorcycle-trip", "sightseeing", "travel-blog"]
 heroImage: "../../assets/blog/exploring-belgrade-a-tour-of-the-city-1.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Motorcycle Journey from Belgrade to Zlatibor"
 description: "Follow my motorcycle trip starting from Belgrade, riding through Serbia's scenic routes, and arriving in Zlatibor."
-pubDate: 2026-12-26
+pubDate: 2026-07-11
 journey: "2026-balkans"
 tags: ["motorcycle-travel", "serbia", "zlatibor", "belgrade", "montenegro", "touring"]
 heroImage: "../../assets/blog/motorcycle-journey-from-belgrade-to-zlatibor-1.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Two Days Grounded in Podgorica"
 description: "Reflections on a two-day unexpected stop in Podgorica following a motorcycle wheel issue."
-pubDate: 2026-12-26
+pubDate: 2026-07-12
 journey: "2026-balkans"
 tags: ["motorcycle-travel", "podgorica", "montenegro", "travel-log", "motorcycle-maintenance"]
 heroImage: "../../assets/blog/two-days-grounded-in-podgorica-1.jpg"

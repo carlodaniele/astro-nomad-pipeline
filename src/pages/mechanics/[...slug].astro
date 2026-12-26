@@ -3,21 +3,50 @@ import { type CollectionEntry, getCollection, render } from 'astro:content';
 import BookChapter from '../../layouts/BookChapter.astro';
 
 export async function getStaticPaths() {
-	const chapters = await getCollection('mechanics');
-	return chapters
+	const chapters = (await getCollection('mechanics'))
 		.filter((chapter) => !chapter.data.draft)
-		.map((chapter) => ({
+		.sort(
+			(a, b) =>
+				a.data.part - b.data.part ||
+				a.data.chapter - b.data.chapter,
+		);
+
+	return chapters
+		.map((chapter, index) => ({
 			params: { slug: chapter.id },
-			props: chapter,
+			props: {
+				chapter,
+				previous: index > 0
+					? {
+							title: chapters[index - 1].data.title,
+							url: `/mechanics/${chapters[index - 1].id}/`,
+						}
+					: undefined,
+				next: index < chapters.length - 1
+					? {
+							title: chapters[index + 1].data.title,
+							url: `/mechanics/${chapters[index + 1].id}/`,
+						}
+					: undefined,
+			},
 		}));
 }
 
-type Props = CollectionEntry<'mechanics'>;
+type ChapterLink = {
+	title: string;
+	url: string;
+};
 
-const chapter = Astro.props;
+type Props = {
+	chapter: CollectionEntry<'mechanics'>;
+	previous?: ChapterLink;
+	next?: ChapterLink;
+};
+
+const { chapter, previous, next } = Astro.props;
 const { Content } = await render(chapter);
 ---
 
-<BookChapter {...chapter.data}>
+<BookChapter {...chapter.data} previous={previous} next={next}>
 	<Content />
 </BookChapter>

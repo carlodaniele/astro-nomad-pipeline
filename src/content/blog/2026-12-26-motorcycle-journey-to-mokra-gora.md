@@ -1,7 +1,7 @@
 ---
 title: "Motorcycle Journey to Mokra Gora"
 description: "A firsthand motorcycle travel account of arriving in Mokra Gora, Serbia, navigating remote roads, and exploring the local railway museum and mountain surroundings."
-pubDate: 2026-12-26
+pubDate: 2026-07-04
 journey: "2026-balkans"
 tags: ["motorcycle-travel", "serbia", "mokra-gora", "touring", "travel-diary"]
 heroImage: "../../assets/blog/motorcycle-journey-to-mokra-gora-1.jpg"
