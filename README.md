@@ -41,6 +41,11 @@ The `src/content/` directory contains "collections" of related Markdown and MDX 
 
 Any static assets, like images, can be placed in the `public/` directory.
 
+## Mathematical notation
+
+Markdown and MDX support KaTeX formulas: use `$...$` for inline math and
+`$$` on separate lines around display math.
+
 ## 🧞 Commands
 
 All commands are run from the root of the project, from a terminal:

@@ -1,0 +1,107 @@
+<dialog class="image-lightbox" aria-label="Immagine ingrandita">
+	<button class="image-lightbox-close" type="button" aria-label="Chiudi immagine" autofocus>
+		&times;
+	</button>
+	<img alt="" />
+</dialog>
+
+<script>
+	const lightbox = document.querySelector<HTMLDialogElement>('.image-lightbox');
+	const lightboxImage = lightbox?.querySelector<HTMLImageElement>('img');
+
+	if (!lightbox || !lightboxImage) {
+		throw new Error('Image lightbox dialog markup is missing.');
+	}
+
+	document.querySelectorAll<HTMLImageElement>('.prose img').forEach((image) => {
+		const media = image.closest('picture') ?? image;
+		if (media.closest('a, button')) return;
+
+		const trigger = document.createElement('button');
+		trigger.className = 'image-lightbox-trigger';
+		trigger.type = 'button';
+		trigger.setAttribute(
+			'aria-label',
+			image.alt ? `Apri immagine ingrandita: ${image.alt}` : 'Apri immagine ingrandita',
+		);
+		media.before(trigger);
+		trigger.append(media);
+
+		trigger.addEventListener('click', () => {
+			lightboxImage.src = image.currentSrc || image.src;
+			lightboxImage.alt = image.alt;
+			lightbox.showModal();
+		});
+	});
+
+	lightbox.querySelector('.image-lightbox-close')?.addEventListener('click', () => lightbox.close());
+	lightbox.addEventListener('keydown', (event) => {
+		if (event.key !== 'Escape') return;
+		event.preventDefault();
+		lightbox.close();
+	});
+	lightbox.addEventListener('click', (event) => {
+		if (event.target === lightbox) lightbox.close();
+	});
+</script>
+
+<style is:global>
+	.image-lightbox-trigger {
+		display: inline-block;
+		max-width: 100%;
+		padding: 0;
+		border: 0;
+		background: none;
+		vertical-align: middle;
+		cursor: zoom-in;
+	}
+
+	.image-lightbox-trigger:focus-visible,
+	.image-lightbox-close:focus-visible {
+		outline: 3px solid #fff;
+		outline-offset: 3px;
+	}
+
+	.image-lightbox-trigger img {
+		display: block;
+	}
+
+	.image-lightbox {
+		max-width: 96vw;
+		max-height: 96vh;
+		padding: 3.5rem 0 0;
+		border: 0;
+		background: transparent;
+		overflow: hidden;
+	}
+
+	.image-lightbox::backdrop {
+		background: rgb(0 0 0 / 85%);
+	}
+
+	.image-lightbox img {
+		display: block;
+		max-width: 96vw;
+		max-height: calc(96vh - 3.5rem);
+		object-fit: contain;
+		border-radius: 4px;
+		box-shadow: 0 8px 40px rgb(0 0 0 / 60%);
+	}
+
+	.image-lightbox-close {
+		position: absolute;
+		top: 0;
+		right: 0;
+		display: grid;
+		width: 2.75rem;
+		height: 2.75rem;
+		place-items: center;
+		border: 0;
+		border-radius: 50%;
+		background: rgb(255 255 255 / 15%);
+		color: #fff;
+		font-size: 1.75rem;
+		line-height: 1;
+		cursor: pointer;
+	}
+</style>

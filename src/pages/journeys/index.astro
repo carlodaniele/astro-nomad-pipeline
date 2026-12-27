@@ -7,6 +7,7 @@ import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import PageHero from '../../components/PageHero.astro';
 import { SITE_TITLE } from '../../consts';
+import { getBlogPostUrl } from '../../utils/blog';
 
 const [journeys, posts] = await Promise.all([getCollection('journeys'), getCollection('blog')]);
 const journeyEntries = journeys
@@ -38,7 +39,7 @@ const heroImage = heroPost?.data.heroImage ?? heroJourney?.journey.data.heroImag
 				<ul>
 					{heroPost && heroImage && (
 						<li class="featured-post">
-							<a class="featured-link" href={`/blog/${heroPost.id}/`}>
+							<a class="featured-link" href={getBlogPostUrl(heroPost.id)}>
 								<PageHero
 									image={heroImage}
 									imageAlt={`${heroPost.data.title} article cover`}

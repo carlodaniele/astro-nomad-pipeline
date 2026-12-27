@@ -62,6 +62,9 @@ La potenza prodotta dal motore deve raggiungere la ruota posteriore. A occuparsi
 
 Il primo elemento che il motociclista incontra è **la frizione**, comandata dalla leva posta sul lato sinistro del manubrio. Il suo gruppo meccanico si trova normalmente all'interno del carter motore, quindi non è direttamente visibile. La leva, il relativo cavo o circuito idraulico e il meccanismo di comando sono invece riconoscibili dall'esterno.
 
+![Trasmissione finale a catena della Yamaha Ténéré 700 World Raid](../../../assets/mechanics/chapter-2/t7-trasmissione.webp)
+*Schema della trasmissione finale a catena della Yamaha Ténéré 700 World Raid.*
+
 Dietro la frizione si trova **il cambio**, integrato nel gruppo motore. Nelle motociclette moderne è generalmente un cambio sequenziale, comandato attraverso la pedalina sul lato sinistro. Il pilota utilizza il piede per selezionare le marce, mentre la leva della frizione permette di gestire il collegamento tra motore e trasmissione durante le cambiate e le partenze.
 
 Sulla Ténéré 700 World Raid il cambio dispone di sei rapporti. Il dato è riportato nella [scheda tecnica Yamaha del modello 2023](https://cdn2.yamaha-motor.eu/prod/product-assets/2023/XTZ700D/Factsheets/2023-XTZ700D_en.pdf).
@@ -83,6 +86,9 @@ Il telaio è la struttura portante della motocicletta. Sostiene il motore, colle
 Non tutte le moto utilizzano lo stesso tipo di telaio. Le soluzioni costruttive cambiano in funzione del progetto e dell'impiego previsto. Nelle Adventure si incontrano frequentemente strutture in tubi d'acciaio, progettate per offrire un equilibrio tra resistenza, peso e comportamento dinamico.
 
 La Ténéré 700 World Raid 2023 utilizza un telaio a doppia culla in acciaio. La struttura circonda il motore e lo sostiene attraverso appositi punti di fissaggio. La sua forma è riconoscibile osservando la moto senza le principali coperture laterali: i tubi costituiscono una parte importante della struttura che collega la zona anteriore a quella centrale.
+
+![Telaio e ciclistica della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-telatio-ciclistica.webp)
+*Infografica del telaio e della ciclistica della Yamaha Ténéré 700 World Raid 2023.*
 
 Nella parte posteriore si trova il **telaietto**, una struttura collegata al telaio principale che sostiene elementi come la sella, le parti posteriori della carrozzeria e, a seconda del progetto, alcuni componenti destinati al trasporto dei bagagli. La sua costruzione e la sua capacità di carico variano da modello a modello.
 
@@ -106,21 +112,27 @@ Telaio, telaietto, forcellone, sterzo e sospensioni costituiscono la struttura p
 
 Le ruote rappresentano il collegamento fisico tra la motocicletta e il terreno. Sostengono il peso del mezzo e del suo carico, trasmettono le forze di accelerazione e frenata e devono garantire aderenza sulle superfici più diverse.
 
+![Ruote, freni e impianto elettrico della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-ruote-freni-impiano-elettrico.webp)
+*Infografica delle ruote, dei freni e dell'impianto elettrico della Yamaha Ténéré 700 World Raid 2023.*
+
 Una ruota è composta da diversi elementi: mozzo, cerchio, raggi quando presenti e pneumatico. Il mozzo è la parte centrale, collegata alla forcella anteriormente e al forcellone posteriormente attraverso i rispettivi perni. Il cerchio costituisce la struttura circolare sulla quale viene montato lo pneumatico.
 
 Sulle Adventure sono molto diffuse le ruote a raggi, apprezzate per la loro capacità di assorbire e distribuire le sollecitazioni. Esistono anche ruote in lega, con una struttura diversa e senza raggi tradizionali. La scelta dipende dal progetto della moto e dal tipo di utilizzo previsto.
 
-La Ténéré 700 World Raid 2023 utilizza ruote a raggi con cerchi in alluminio. Il diametro è di 21 pollici all'anteriore e 18 pollici al posteriore. Questa combinazione è comune sulle Adventure orientate anche al fuoristrada, perché permette di utilizzare pneumatici con una buona scelta di profili e costruzioni.
+La Ténéré 700 World Raid 2023 utilizza ruote a raggi con cerchi in alluminio. **Il diametro è di 21 pollici all'anteriore e 18 pollici al posteriore**. Questa combinazione è comune sulle Adventure orientate anche al fuoristrada, perché permette di utilizzare pneumatici con una buona scelta di profili e costruzioni.
 
 Gli pneumatici sono l'unico punto di contatto della moto con la superficie stradale. La loro struttura e il disegno del battistrada influenzano aderenza, stabilità, frenata e comportamento sui diversi fondi. Le misure, gli indici di carico e di velocità sono riportati sul fianco e devono essere compatibili con le prescrizioni del costruttore.
 
-Sulla World Raid 2023 la scheda tecnica Yamaha indica una misura 90/90-21 all'anteriore e 150/70 R18 al posteriore. Questi dati, insieme alle caratteristiche delle ruote, sono consultabili nella [documentazione ufficiale del modello](https://cdn2.yamaha-motor.eu/prod/product-assets/2023/XTZ700D/Factsheets/2023-XTZ700D_en.pdf).
+Sulla World Raid 2023 la scheda tecnica Yamaha indica una misura **90/90-21 all'anteriore e 150/70 R18 al posteriore**. Questi dati, insieme alle caratteristiche delle ruote, sono consultabili nella [documentazione ufficiale del modello](https://cdn2.yamaha-motor.eu/prod/product-assets/2023/XTZ700D/Factsheets/2023-XTZ700D_en.pdf).
 
 **L'impianto frenante** permette di ridurre la velocità e arrestare la motocicletta. Nelle moto moderne è generalmente idraulico e comprende una pompa, tubazioni, pinze, pastiglie e dischi. Il pilota agisce sulla leva anteriore, posta sul lato destro del manubrio, e sul pedale del freno posteriore, collocato sul lato destro della moto.
 
+![Impianto frenante della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-impianto-frenante.webp)
+*Infografica dell'impianto frenante della Yamaha Ténéré 700 World Raid 2023.*
+
 I dischi sono fissati alle ruote e ruotano insieme a esse. Le pinze, invece, sono collegate alla forcella anteriormente e al supporto del forcellone posteriormente. Quando il pilota aziona il freno, le pastiglie vengono premute contro i dischi e generano l'attrito necessario a rallentare la rotazione.
 
-La Ténéré World Raid 2023 dispone di due dischi anteriori da 282 mm e di un disco posteriore da 245 mm. L'impianto è assistito dall'ABS, il sistema antibloccaggio che interviene per limitare il bloccaggio delle ruote durante la frenata. La versione 2023 prevede tre modalità selezionabili dell'ABS, secondo la configurazione descritta da Yamaha.
+La Ténéré World Raid 2023 dispone di **due dischi anteriori da 282 mm e di un disco posteriore da 245 mm**. L'impianto è assistito dall'ABS, il sistema antibloccaggio che interviene per limitare il bloccaggio delle ruote durante la frenata. La versione 2023 prevede tre modalità selezionabili dell'ABS, secondo la configurazione descritta da Yamaha.
 
 **L'impianto elettrico** comprende tutti i componenti che producono, accumulano, distribuiscono e utilizzano energia elettrica. La batteria è uno degli elementi principali, ma non l'unico: fanno parte del sistema anche il circuito di ricarica, il motorino d'avviamento, il cablaggio, i fusibili, i relè, le centraline, i sensori e i dispositivi di illuminazione.
 
