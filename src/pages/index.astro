@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
+import headerImage from '../assets/header.jpeg';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -25,10 +26,6 @@ const journeyCards = journeys
 	.filter(({ posts }) => posts.length > 0)
 	.sort((a, b) => b.posts[0].data.pubDate.valueOf() - a.posts[0].data.pubDate.valueOf());
 
-const heroPost = allPosts
-	.filter((post) => post.data.heroImage)
-	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())[0];
-const heroJourney = journeyCards.find(({ journey }) => journey.id === heroPost?.data.journey)?.journey;
 ---
 
 <!doctype html>
@@ -40,28 +37,25 @@ const heroJourney = journeyCards.find(({ journey }) => journey.id === heroPost?.
 	<body>
 		<Header />
 		<main>
-			{heroPost?.data.heroImage && (
-				<section class="hero" aria-labelledby="hero-title">
-					<Image
-						class="hero-image"
-						src={heroPost.data.heroImage}
-						alt={`${heroPost.data.title} travel image`}
-						width={2000}
-						height={1100}
-						loading="eager"
-					/>
-					<div class="hero-shade"></div>
-					<div class="hero-copy">
-						<p class="eyebrow">A motorcycle travel journal</p>
-						<h1 id="hero-title">{SITE_TITLE}</h1>
-						<p class="hero-description">
-							Routes, landscapes, and stories from the saddle.
-						</p>
-						<a class="hero-link" href="#journeys">Explore the journeys <span aria-hidden="true">↓</span></a>
-					</div>
-					{heroJourney && <p class="hero-caption">{heroJourney.data.region}</p>}
-				</section>
-			)}
+			<section class="hero" aria-labelledby="hero-title">
+				<Image
+					class="hero-image"
+					src={headerImage}
+					alt="Illustration of two motorcyclists riding through the desert"
+					width={2000}
+					height={1100}
+					loading="eager"
+				/>
+				<div class="hero-shade"></div>
+				<div class="hero-copy">
+					<p class="eyebrow">A motorcycle travel journal</p>
+					<h1 id="hero-title">{SITE_TITLE}</h1>
+					<p class="hero-description">
+						Routes, landscapes, and stories from the saddle.
+					</p>
+					<a class="hero-link" href="#journeys">Explore the journeys <span aria-hidden="true">↓</span></a>
+				</div>
+			</section>
 
 			<section class="journeys-section" id="journeys" aria-labelledby="journeys-title">
 				<div class="section-heading">
@@ -187,15 +181,6 @@ const heroJourney = journeyCards.find(({ journey }) => journey.id === heroPost?.
 	}
 	.hero-link:hover {
 		color: #e8bc72;
-	}
-	.hero-caption {
-		position: absolute;
-		right: 32px;
-		bottom: 20px;
-		z-index: 1;
-		margin: 0;
-		color: white;
-		font-size: 13px;
 	}
 	.journeys-section {
 		width: min(1180px, calc(100% - 64px));
@@ -323,9 +308,6 @@ const heroJourney = journeyCards.find(({ journey }) => journey.id === heroPost?.
 		}
 		.hero-description {
 			font-size: 18px;
-		}
-		.hero-caption {
-			right: 20px;
 		}
 		.journeys-section {
 			padding: 58px 0 72px;
