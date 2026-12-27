@@ -8,6 +8,7 @@ interface Props {
 	title: string;
 	description: string;
 	imagePosition?: string;
+	viewportHeight?: boolean;
 }
 
 const {
@@ -16,22 +17,31 @@ const {
 	title,
 	description,
 	imagePosition = 'center 75%',
+	viewportHeight = false,
 } = Astro.props;
 ---
 
 <section
-	class="page-hero"
+	class:list={['page-hero', { 'page-hero-full-height': viewportHeight }]}
 	aria-label={title}
 	style={`--page-hero-image-position:${imagePosition};`}
 >
 	<div class="page-hero-media">
-		<Image class="page-hero-image" src={image} alt={imageAlt} width={1800} height={900} loading="eager" />
+		<Image
+			class="page-hero-image"
+			src={image}
+			alt={imageAlt}
+			width={viewportHeight ? 2000 : 1800}
+			height={viewportHeight ? 1100 : 900}
+			loading="eager"
+		/>
 	</div>
 	<div class="page-hero-shade"></div>
 	<div class="page-hero-copy">
 		<p class="page-hero-eyebrow"><slot /></p>
 		<h1>{title}</h1>
 		<p class="page-hero-description">{description}</p>
+		{Astro.slots.has('action') && <div class="page-hero-action"><slot name="action" /></div>}
 	</div>
 </section>
 
@@ -46,6 +56,12 @@ const {
 		overflow: hidden;
 		background: #26362f;
 		color: white;
+	}
+	.page-hero.page-hero-full-height {
+		height: auto;
+		min-height: calc(100vh - 5rem);
+		min-height: calc(100svh - 5rem);
+		align-items: flex-start;
 	}
 	.page-hero-media {
 		position: absolute;
@@ -99,9 +115,52 @@ const {
 		font-size: 18px;
 		line-height: 1.5;
 	}
+	.page-hero-full-height .page-hero-copy {
+		width: min(1180px, calc(100% - 64px));
+		padding: max(72px, calc((100vh - 5rem) * 0.35)) 0 112px;
+		padding-top: max(72px, calc((100svh - 5rem) * 0.35));
+	}
+	.page-hero-full-height .page-hero-shade {
+		background: rgba(17, 28, 23, 0.42);
+	}
+	.page-hero-full-height .page-hero-eyebrow {
+		margin-bottom: 16px;
+		font-size: 14px;
+		font-weight: 700;
+	}
+	.page-hero-full-height h1 {
+		max-width: 780px;
+		margin-bottom: 18px;
+		font-size: 64px;
+		line-height: 1.02;
+	}
+	.page-hero-full-height .page-hero-description {
+		display: block;
+		max-width: 560px;
+		font-size: 20px;
+	}
+	.page-hero-action :global(a) {
+		display: inline-flex;
+		align-items: center;
+		gap: 12px;
+		margin-top: 30px;
+		padding-bottom: 5px;
+		border-bottom: 1px solid #e8bc72;
+		color: white;
+		font-size: 16px;
+		font-weight: 700;
+		text-decoration: none;
+	}
+	.page-hero-action :global(a:hover) {
+		color: #e8bc72;
+	}
 	@media (max-width: 620px) {
 		.page-hero {
 			height: 440px;
+		}
+		.page-hero.page-hero-full-height {
+			min-height: calc(100vh - 4.5rem);
+			min-height: calc(100svh - 4.5rem);
 		}
 		.page-hero-copy {
 			width: calc(100% - 40px);
@@ -109,6 +168,17 @@ const {
 		}
 		.page-hero h1 {
 			font-size: 40px;
+		}
+		.page-hero-full-height .page-hero-copy {
+			width: calc(100% - 40px);
+			padding: max(72px, calc((100vh - 4.5rem) * 0.35)) 0 32px;
+			padding-top: max(72px, calc((100svh - 4.5rem) * 0.35));
+		}
+		.page-hero-full-height h1 {
+			font-size: 48px;
+		}
+		.page-hero-full-height .page-hero-description {
+			font-size: 18px;
 		}
 	}
 </style>
