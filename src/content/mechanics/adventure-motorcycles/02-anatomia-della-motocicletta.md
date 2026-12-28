@@ -33,21 +33,21 @@ Il motore, tuttavia, non è un componente isolato. Per funzionare ha bisogno di 
 
 **Il sistema di aspirazione** porta l'aria dall'ambiente esterno fino ai cilindri. Il suo percorso comprende una presa d'aria, un filtro e una serie di condotti. L'aria viene raccolta e convogliata verso l'airbox, il contenitore nel quale si trova il filtro, e successivamente raggiunge il motore attraverso i corpi farfallati.
 
-![Sistema di aspirazione della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-infografica-aspirazione.webp)
+![Sistema di aspirazione della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-intake-system-infographic.png)
 *Infografica del sistema di aspirazione della Yamaha Ténéré 700 World Raid 2023.*
 
 Sulla Ténéré World Raid l'airbox è progettato anche in funzione dell'impiego fuoristradistico. La presenza di polvere e sabbia rende infatti particolarmente importante impedire che le particelle entrino nel motore. Il filtro dell'aria è quindi un elemento da conoscere e controllare, soprattutto quando si viaggia su piste sterrate.
 
 **Il sistema di scarico** svolge il percorso opposto: raccoglie i gas prodotti dalla combustione e li convoglia verso l'esterno. È composto da collettori, che partono dalla testata, e da uno o più elementi di scarico, tra cui il silenziatore. Quest'ultimo contribuisce a contenere il rumore e, insieme agli altri elementi dell'impianto, partecipa alla gestione dei gas di scarico.
 
-![Sistema di scarico della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-scarico.webp)
+![Sistema di scarico della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-sistema-di-scarico.png)
 *Infografica del sistema di scarico della Yamaha Ténéré 700 World Raid 2023.*
 
 Sulla Ténéré 700 World Raid i collettori scendono dalla zona anteriore del motore e si raccordano al resto dell'impianto. Il silenziatore è collocato sul lato destro della moto, in posizione relativamente alta rispetto alla parte inferiore del telaio.
 
 **Il sistema di raffreddamento** ha il compito di controllare la temperatura del motore. Nelle moto raffreddate a liquido, come la Ténéré, comprende un radiatore, una pompa, un termostato, tubazioni e un ventilatore elettrico. Il radiatore è generalmente collocato nella parte anteriore, dove può ricevere il flusso d'aria generato dal movimento della moto.
 
-![Sistema di raffreddamento della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-raffreddamento.webp)
+![Sistema di raffreddamento della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-cooling-system-infographic.png)
 *Infografica del sistema di raffreddamento della Yamaha Ténéré 700 World Raid 2023.*
 
 Osservando la Ténéré frontalmente si riconosce il radiatore dietro la griglia di protezione, nella zona compresa tra i fianchi della carrozzeria e la parte anteriore del motore. Le tubazioni collegano il radiatore al circuito interno del motore, mentre la ventola interviene quando il flusso d'aria naturale non è sufficiente a smaltire il calore.
