@@ -15,11 +15,13 @@ Per capire come funziona una motocicletta non è necessario conoscere tutte le l
 
 Il primo è quello di **forza**. In meccanica, una forza è un'azione capace di modificare lo stato di movimento di un corpo oppure di deformarlo. Quando si accelera, il motore genera una forza che, attraverso la trasmissione, viene applicata alla ruota posteriore. Quando si frena, le pastiglie esercitano una forza sui dischi, opponendosi alla loro rotazione. Anche una sospensione, quando incontra un ostacolo, esercita forze che contribuiscono a controllare il movimento della ruota.
 
-La forza si misura in newton, indicati con la lettera N. Un newton corrisponde alla forza necessaria per imprimere a una massa di un chilogrammo un'accelerazione di un metro al secondo quadrato.
+La forza si misura in newton, indicati con la lettera **N**. Un newton corrisponde alla forza necessaria per imprimere a una massa di un chilogrammo un'accelerazione di un metro al secondo quadrato.
 
 La forza, da sola, non descrive però tutto ciò che accade durante un movimento. Per capire quanta energia viene trasferita occorre introdurre il concetto di **lavoro**.
 
 In fisica, si compie un lavoro quando una forza provoca uno spostamento. Il caso più semplice è quello in cui la forza e lo spostamento hanno la stessa direzione: il lavoro si calcola moltiplicando la forza per la distanza percorsa.
+
+<div class="formula-box">
 
 La formula è:
 
@@ -29,9 +31,11 @@ $$
 
 dove:
 
-- L è il lavoro, misurato in joule (J);
-- F è la forza, espressa in newton (N);
-- s è lo spostamento, espresso in metri (m).
+- **L** è il lavoro, misurato in joule (**J**);
+- **F** è la forza, espressa in newton (**N**);
+- **s** è lo spostamento, espresso in metri (**m**).
+
+</div>
 
 Se si spinge una motocicletta con una forza di 100 N e la si fa avanzare di 5 metri nella stessa direzione, si compie un lavoro di 500 joule.
 
@@ -41,13 +45,17 @@ Il lavoro è strettamente collegato al concetto di **energia**. L'energia rappre
 
 Anche una motocicletta ferma in cima a una salita possiede energia potenziale, che diminuisce quando scende. Durante la marcia, invece, possiede energia cinetica, legata alla sua massa e alla velocità.
 
+<div class="formula-box">
+
 L'energia cinetica di un corpo in movimento è descritta dalla formula:
 
 $$
 E_c = \frac{1}{2}mv^2
 $$
 
-dove m rappresenta la massa in chilogrammi e v la velocità in metri al secondo.
+dove **m** rappresenta la massa in chilogrammi e *v* la velocità in metri al secondo.
+
+</div>
 
 La presenza della velocità al quadrato è importante: se la velocità raddoppia, l'energia cinetica diventa quattro volte maggiore. Questo aiuta a capire perché una motocicletta lanciata a velocità elevata richieda molta più energia per essere arrestata rispetto alla stessa moto che procede lentamente.
 
@@ -55,7 +63,9 @@ L'energia non viene creata dal motore dal nulla. Il carburante contiene energia 
 
 Per descrivere la rapidità con cui viene compiuto un lavoro si utilizza un altro concetto: la **potenza**.
 
-La potenza indica quanto lavoro viene svolto nell'unità di tempo. Si misura in watt (W), oppure in kilowatt (kW), dove un kilowatt corrisponde a 1.000 watt.
+La potenza indica quanto lavoro viene svolto nell'unità di tempo. Si misura in watt (**W**), oppure in kilowatt (**kW**), dove un kilowatt corrisponde a 1.000 watt.
+
+<div class="formula-box">
 
 La relazione fondamentale è:
 
@@ -63,11 +73,13 @@ $$
 P = \frac{L}{t}
 $$
 
-dove P è la potenza, L il lavoro e t il tempo impiegato.
+dove **P** è la potenza, **L** il lavoro e **t** il tempo impiegato.
+
+</div>
 
 Due motori possono compiere lo stesso lavoro, ma quello che lo realizza in meno tempo sviluppa una potenza maggiore. È questa la differenza tra energia e potenza: l'energia indica una quantità, mentre la potenza descrive la velocità con cui viene trasferita o trasformata.
 
-Nelle schede tecniche delle motociclette la potenza del motore viene normalmente espressa in kilowatt oppure in cavalli. In Italia si utilizza spesso il cavallo vapore (CV): 1 kW equivale a circa 1,36 CV.
+Nelle schede tecniche delle motociclette la potenza del motore viene normalmente espressa in kilowatt oppure in cavalli. In Italia si utilizza spesso il cavallo vapore (**CV**): 1 **kW** equivale a circa 1,36 **CV**.
 
 La potenza dichiarata da un costruttore indica quindi quanto rapidamente il motore è in grado di trasformare l'energia del carburante in lavoro meccanico, nelle condizioni di funzionamento previste.
 
@@ -79,6 +91,8 @@ La **coppia motrice** misura la capacità di una forza di produrre una rotazione
 
 Per comprendere il concetto si può immaginare di utilizzare una chiave per allentare un dado. Applicando una forza all'estremità della chiave si genera un momento torcente attorno all'asse del dado. Più il punto di applicazione della forza è lontano dall'asse di rotazione, maggiore è la coppia ottenuta a parità di forza.
 
+<div class="formula-box">
+
 Nel caso più semplice, quando la forza è perpendicolare alla leva, la relazione è:
 
 $$
@@ -87,15 +101,17 @@ $$
 
 dove:
 
-- C è la coppia, misurata in newton metro (Nm);
-- F è la forza applicata, in newton;
-- r è la distanza tra il punto di applicazione della forza e l'asse di rotazione, in metri.
+- **C** è la coppia, misurata in newton metro (**Nm**);
+- **F** è la forza applicata, in newton;
+- **r** è la distanza tra il punto di applicazione della forza e l'asse di rotazione, in metri.
 
-Una forza di 100 N applicata a 0,20 metri dall'asse produce una coppia di 20 Nm.
+</div>
+
+Una forza di 100 **N** applicata a 0,20 metri dall'asse produce una coppia di 20 **Nm**.
 
 La coppia motrice viene normalmente indicata nelle schede tecniche in newton metro. È un valore importante perché descrive il momento torcente che il motore è in grado di sviluppare e che, attraverso la trasmissione, può essere utilizzato per far girare la ruota.
 
-Il **regime di rotazione** indica invece quante volte l'albero motore compie una rotazione completa nell'unità di tempo. Sulle motociclette viene espresso abitualmente in giri al minuto, abbreviati in giri/min oppure rpm.
+Il **regime di rotazione** indica invece quante volte l'albero motore compie una rotazione completa nell'unità di tempo. Sulle motociclette viene espresso abitualmente in giri al minuto, abbreviati in giri/min oppure **rpm**.
 
 Quando il motore gira a 3.000 giri/min, significa che l'albero motore compie 3.000 rotazioni complete in un minuto. Se il regime sale a 6.000 giri/min, il numero di rotazioni nello stesso intervallo di tempo raddoppia.
 
@@ -103,23 +119,33 @@ Il regime non indica direttamente quanta coppia viene prodotta. Un motore può s
 
 La relazione tra coppia e regime permette di determinare la **potenza**.
 
+<div class="formula-box">
+
 Nel caso di un movimento rotatorio, la potenza si calcola moltiplicando la coppia per la velocità angolare:
 
 $$
 P = C \times \omega
 $$
 
-La velocità angolare esprime quanto rapidamente ruota un albero e si misura in radianti al secondo. Nelle schede tecniche delle motociclette è però più comune utilizzare i giri al minuto. Convertendo le unità di misura si ottiene la formula pratica:
+</div>
+
+La velocità angolare esprime quanto rapidamente ruota un albero e si misura in radianti al secondo. Nelle schede tecniche delle motociclette è però più comune utilizzare i giri al minuto.
+
+<div class="formula-box">
+
+Convertendo le unità di misura si ottiene la formula pratica:
 
 $$
 P(kW) = \frac{C(Nm) \times rpm}{9549}
 $$
 
+</div>
+
 La formula mostra un aspetto importante: a parità di coppia, un regime di rotazione maggiore corrisponde a una potenza maggiore.
 
 Questo non significa che un motore debba necessariamente girare sempre ad alti regimi per essere efficace. La curva di coppia e quella di potenza descrivono come cambia il comportamento del propulsore al variare del regime, e permettono di capire a quali velocità di rotazione il motore esprime meglio le proprie caratteristiche.
 
-![Esempio schematico di curve di coppia e potenza di un motore motociclistico]
+![Esempio schematico di curve di coppia e potenza di un motore motociclistico](../../../assets/mechanics/chapter-3/curve-coppia-potenza.png)
 *Esempio di andamento delle curve di coppia e potenza in funzione del regime di rotazione. I valori sono illustrativi e non rappresentano le prestazioni di uno specifico motore.*
 
 La coppia raggiunge normalmente un valore massimo in una determinata fascia di regime e successivamente può diminuire. La potenza, invece, può continuare a crescere anche quando la coppia inizia a calare, perché il motore compie più rotazioni nello stesso intervallo di tempo.
@@ -141,6 +167,9 @@ In altri casi, però, l'attrito rappresenta una fonte di resistenza e di usura. 
 Per limitare questi fenomeni si utilizza la **lubrificazione**.
 
 L'olio forma un film tra le superfici in movimento e riduce il contatto diretto tra le loro asperità microscopiche. In questo modo limita l'attrito e l'usura, contribuisce a dissipare il calore e trasporta alcune impurità verso il filtro, dove possono essere trattenute.
+
+![Schema della lubrificazione di pistone e cilindro in sezione](../../../assets/mechanics/chapter-3/lubrificazione-cilindro-in-sezione.png)
+*Sezione schematica del cilindro*
 
 La lubrificazione non è però identica in tutte le condizioni. In alcune situazioni il film d'olio riesce a separare completamente le superfici; in altre, soprattutto durante l'avviamento o in presenza di carichi elevati, può verificarsi un contatto parziale tra le asperità. La capacità dell'olio di mantenere una protezione adeguata dipende dalla viscosità, dalla temperatura, dalla pressione e dalle caratteristiche del sistema di lubrificazione.
 
@@ -166,7 +195,7 @@ La temperatura è quindi una grandezza da controllare. Un motore progettato per 
 
 Molti sistemi della motocicletta funzionano grazie al movimento di fluidi: aria, olio, carburante e liquido refrigerante. Per comprenderne il funzionamento è utile conoscere tre grandezze: pressione, portata e temperatura.
 
-La **pressione** descrive la forza esercitata da un fluido su una determinata superficie. Si misura nel Sistema Internazionale in pascal (Pa), ma nella pratica motociclistica si utilizzano spesso anche i bar.
+La **pressione** descrive la forza esercitata da un fluido su una determinata superficie. Si misura nel Sistema Internazionale in pascal (**Pa**), ma nella pratica motociclistica si utilizzano spesso anche i **bar**.
 
 Un pascal corrisponde a un newton per metro quadrato. Un bar equivale a 100.000 pascal.
 
@@ -174,7 +203,7 @@ La pressione è presente in numerosi sistemi della moto. Gli pneumatici vengono 
 
 Nel caso degli pneumatici, la pressione interna contribuisce a determinare la forma e la deformazione della carcassa sotto carico. Una pressione non corretta può modificare l'impronta a terra, la risposta dello pneumatico e la temperatura di esercizio. Per questo motivo è importante rispettare i valori indicati dal costruttore, tenendo conto delle condizioni di carico e delle istruzioni previste per il modello.
 
-La **portata** indica invece la quantità di fluido che attraversa una sezione in un determinato intervallo di tempo. Può essere espressa, per esempio, in litri al minuto (L/min) oppure in metri cubi al secondo (m³/s).
+La **portata** indica invece la quantità di fluido che attraversa una sezione in un determinato intervallo di tempo. Può essere espressa, per esempio, in litri al minuto (**L/min**) oppure in metri cubi al secondo (**m³/s**).
 
 Pressione e portata non sono la stessa cosa. La prima descrive una condizione del fluido, mentre la seconda indica quanto fluido viene effettivamente trasferito. Un circuito può presentare una pressione elevata senza garantire una portata sufficiente, per esempio quando un condotto è parzialmente ostruito o un componente limita il passaggio.
 
@@ -182,7 +211,7 @@ Questa distinzione è importante per comprendere il funzionamento della pompa de
 
 Nel sistema di raffreddamento, per esempio, la pompa mette in circolazione il liquido refrigerante tra il motore e il radiatore. Il fluido assorbe calore nelle zone più calde del motore e lo trasferisce al radiatore, dove viene ceduto all'aria esterna.
 
-La **temperatura** indica lo stato termico di un corpo o di un fluido. Nella vita quotidiana viene espressa in gradi Celsius (°C), mentre l'unità del Sistema Internazionale è il kelvin (K).
+La **temperatura** indica lo stato termico di un corpo o di un fluido. Nella vita quotidiana viene espressa in gradi Celsius (**°C**), mentre l'unità del Sistema Internazionale è il kelvin (**K**).
 
 La temperatura influenza il comportamento di molti componenti. L'olio cambia viscosità quando si riscalda, il liquido refrigerante assorbe e trasporta calore, i materiali metallici si dilatano e gli pneumatici modificano le proprie condizioni di esercizio.
 

@@ -53,6 +53,19 @@ const {
 				padding: 1em;
 				color: rgb(var(--gray-dark));
 			}
+			.prose :global(.formula-box) {
+				margin: 2em 0;
+				padding: 1em 1.5em;
+				border: 1px solid #b7794a;
+				border-radius: 8px;
+				background-color: #fff4df;
+			}
+			.prose :global(.formula-box > :first-child) {
+				margin-top: 0;
+			}
+			.prose :global(.formula-box > :last-child) {
+				margin-bottom: 0;
+			}
 			.chapter-header {
 				margin-bottom: 2em;
 				padding: 1.5em 0;
