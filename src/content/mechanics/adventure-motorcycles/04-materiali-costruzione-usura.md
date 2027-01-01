@@ -4,6 +4,8 @@ description: "Come si scelgono e si lavorano i materiali di una moto Adventure e
 chapter: 4
 part: 1
 draft: false
+heroImage: ../../../assets/mechanics/chapter-4/chapter-4.jpg
+heroImageAlt: "Un meccanico controlla la ruota anteriore di una Yamaha Ténéré 700 in un paesaggio desertico"
 ---
 
 ## 4.1 I materiali di una moto Adventure
@@ -13,6 +15,9 @@ Al rientro da un giro su sterrato, lavando la moto, ci accorgiamo che sul bordo 
 Può darsi che la pietra abbia semplicemente asportato una parte della finitura del cerchio. Ma che cosa dovremmo osservare per capire se, nel punto in cui ha ricevuto il colpo, il cerchio si è anche deformato? E quanto ci dice, a questo proposito, la lunghezza del segno?
 
 Lasciamo per il momento da parte il graffio e osserviamo la ruota nel suo insieme. Sulla Yamaha Ténéré 700 World Raid del 2023, che abbiamo cominciato a conoscere nel secondo capitolo, il cerchio è collegato alla parte centrale della ruota, il mozzo, per mezzo di una serie di raggi. Sul mozzo anteriore sono fissati anche i due dischi del freno. All'interno del mozzo si trovano i cuscinetti che permettono alla ruota di girare intorno al perno.
+
+![Ruota anteriore della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-4/t7-ruota-anteriore.jpg)
+*Ruota anteriore della Yamaha Ténéré 700 World Raid 2023.*
 
 In uno spazio relativamente piccolo troviamo componenti che svolgono compiti molto diversi. I raggi lavorano in trazione, la superficie dei dischi viene stretta tra le pastiglie a ogni frenata e, all'interno dei cuscinetti, il carico si trasmette attraverso piccolissime superfici di contatto. Lo pneumatico, che sostiene il carico della moto insieme all'aria in pressione al suo interno, cambia continuamente forma nella zona di contatto con il terreno.
 
@@ -30,6 +35,9 @@ La **ghisa** appartiene anch'essa alla famiglia delle leghe di ferro e carbonio 
 
 Un esempio di impiego della ghisa nei motori è la **canna del cilindro**, la parete interna lungo la quale scorre il pistone. In alcune soluzioni costruttive, all'interno di un cilindro in lega di alluminio viene inserita una canna in ghisa. In altre, la superficie di scorrimento si ottiene applicando un apposito rivestimento direttamente sul cilindro in alluminio. Dall'esterno i due cilindri possono apparire molto simili, ma cambiano le possibilità di intervento quando la superficie interna è usurata o rigata.
 
+![Confronto schematico tra canna in ghisa e rivestimento diretto in un cilindro in lega di alluminio](../../../assets/mechanics/chapter-4/canna-cilindro.jpg)
+*Sezione schematica: canna in ghisa e rivestimento diretto; spessori e colori sono indicativi.*
+
 ### Le leghe di alluminio
 
 A parità di volume, un pezzo in lega di alluminio pesa circa un terzo di un pezzo in acciaio. Per capire che cosa comporti questa differenza sulla motocicletta dobbiamo però considerare anche la forma e le dimensioni del componente.
@@ -40,9 +48,10 @@ Se vogliamo limitare la flessione del tubo in alluminio, possiamo aumentarne il 
 
 Sulla Ténéré 700 World Raid possiamo osservare, una accanto all'altra, due delle applicazioni che abbiamo appena descritto. Il telaio è costituito da tubi d'acciaio, mentre il forcellone posteriore è in lega di alluminio. Se osserviamo di lato uno dei due bracci del forcellone, vediamo anche come varia la sua sezione lungo il tratto che va dal fulcro al perno della ruota.
 
-Per confrontare il peso e la rigidezza di due forcelloni dovremmo quindi conoscere, oltre al materiale, la forma dei bracci, lo spessore delle pareti e il modo in cui i due bracci sono collegati tra loro.
+![Telaio in acciaio e forcellone in lega di alluminio della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-4/t7-telaio-forcellone.jpg)
+*Telaio e forcellone della Yamaha Ténéré 700 World Raid 2023.*
 
-<!-- Illustrazione proposta: vista laterale della World Raid 2023 con dettaglio del telaio e del forcellone. A parte, due sezioni tubolari schematiche di diametro diverso, senza attribuire al modello spessori o profili interni non documentati. -->
+Per confrontare il peso e la rigidezza di due forcelloni dovremmo quindi conoscere, oltre al materiale, la forma dei bracci, lo spessore delle pareti e il modo in cui i due bracci sono collegati tra loro.
 
 ### Plastiche, elastomeri e materiali compositi
 
@@ -60,11 +69,17 @@ Un esempio di **materiale composito** ci riporta alla ruota anteriore. Se potess
 
 La gomma permette allo pneumatico di adattarsi alle irregolarità del terreno e protegge le tele. I fili resistono alla trazione e limitano la deformazione dello pneumatico gonfiato. Per questo un taglio che raggiunge le tele ha conseguenze diverse da un'abrasione superficiale della gomma, anche quando lo pneumatico mantiene la pressione.
 
+![Sezione schematica di uno pneumatico con tele e battistrada, e confronto tra abrasione superficiale e taglio profondo](../../../assets/mechanics/chapter-4/pneumatico-tele-battistrada-danni.jpg)
+*Struttura dello pneumatico e confronto tra un'abrasione superficiale e un taglio che raggiunge le tele.*
+
 ## 4.2 Come si costruisce un componente
 
 Osservando da vicino un carter del motore possiamo distinguere zone leggermente ruvide, spigoli arrotondati, nervature e fori per il passaggio delle viti. Se avessimo la possibilità di osservarlo anche dall'interno, vedremmo che alcune superfici hanno un aspetto molto diverso. Le sedi dei cuscinetti sono regolari e sulle superfici di unione con gli altri elementi del carter si possono spesso riconoscere le tracce lasciate da un utensile.
 
 Queste differenze ci aiutano a ricostruire, almeno in parte, le fasi attraverso le quali si arriva al componente finito.
+
+![Semicarter inferiore della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-4/t7-semicarter-inferiore.jpg)
+*Semicarter inferiore della Yamaha Ténéré 700 World Raid 2023.*
 
 ### Fusione e forgiatura
 
@@ -250,18 +265,18 @@ Nel motore, a pochi centimetri di distanza l'una dall'altra, troviamo superfici 
 
 ### Glossario del capitolo
 
-| Termine | Significato |
+| **Termine** | Significato |
 | --- | --- |
-| Abrasione | Asportazione di materiale dovuta allo sfregamento di sporgenze o particelle dure. |
-| Corrosione galvanica | Corrosione favorita dal contatto elettrico tra materiali metallici diversi in presenza di un liquido conduttore. |
-| Cricca | Fessura nel materiale che può estendersi sotto l'azione delle sollecitazioni. |
-| Durezza | Resistenza locale di un materiale alla penetrazione. |
-| Elastomero | Materiale capace di recuperare in larga parte la forma iniziale anche dopo deformazioni considerevoli. |
-| Fatica | Danneggiamento progressivo di un materiale sottoposto a sollecitazioni ripetute. |
-| Lega | Materiale con proprietà metalliche formato da più elementi, almeno uno dei quali metallico. |
-| Materiale composito | Materiale in cui costituenti distinti, come i fili e la gomma di uno pneumatico, collaborano a sostenere le sollecitazioni. |
-| Rigidezza | Resistenza di un componente alla deformazione sotto carico. |
-| Tenacità | Capacità di un materiale di assorbire energia prima della rottura. |
+| **Abrasione** | Asportazione di materiale dovuta allo sfregamento di sporgenze o particelle dure. |
+| **Corrosione galvanica** | Corrosione favorita dal contatto elettrico tra materiali metallici diversi in presenza di un liquido conduttore. |
+| **Cricca** | Fessura nel materiale che può estendersi sotto l'azione delle sollecitazioni. |
+| **Durezza** | Resistenza locale di un materiale alla penetrazione. |
+| **Elastomero** | Materiale capace di recuperare in larga parte la forma iniziale anche dopo deformazioni considerevoli. |
+| **Fatica** | Danneggiamento progressivo di un materiale sottoposto a sollecitazioni ripetute. |
+| **Lega** | Materiale con proprietà metalliche formato da più elementi, almeno uno dei quali metallico. |
+| **Materiale composito** | Materiale in cui costituenti distinti, come i fili e la gomma di uno pneumatico, collaborano a sostenere le sollecitazioni. |
+| **Rigidezza** | Resistenza di un componente alla deformazione sotto carico. |
+| **Tenacità** | Capacità di un materiale di assorbire energia prima della rottura. |
 
 ### Per approfondire
 

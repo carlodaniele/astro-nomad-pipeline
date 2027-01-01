@@ -145,7 +145,7 @@ La formula mostra un aspetto importante: a parità di coppia, un regime di rotaz
 
 Questo non significa che un motore debba necessariamente girare sempre ad alti regimi per essere efficace. La curva di coppia e quella di potenza descrivono come cambia il comportamento del propulsore al variare del regime, e permettono di capire a quali velocità di rotazione il motore esprime meglio le proprie caratteristiche.
 
-![Esempio schematico di curve di coppia e potenza di un motore motociclistico](../../../assets/mechanics/chapter-3/curve-coppia-potenza.png)
+![Esempio schematico di curve di coppia e potenza di un motore motociclistico](../../../assets/mechanics/chapter-3/curve-coppia-potenza.jpg)
 *Esempio di andamento delle curve di coppia e potenza in funzione del regime di rotazione. I valori sono illustrativi e non rappresentano le prestazioni di uno specifico motore.*
 
 La coppia raggiunge normalmente un valore massimo in una determinata fascia di regime e successivamente può diminuire. La potenza, invece, può continuare a crescere anche quando la coppia inizia a calare, perché il motore compie più rotazioni nello stesso intervallo di tempo.
@@ -168,7 +168,7 @@ Per limitare questi fenomeni si utilizza la **lubrificazione**.
 
 L'olio forma un film tra le superfici in movimento e riduce il contatto diretto tra le loro asperità microscopiche. In questo modo limita l'attrito e l'usura, contribuisce a dissipare il calore e trasporta alcune impurità verso il filtro, dove possono essere trattenute.
 
-![Schema della lubrificazione di pistone e cilindro in sezione](../../../assets/mechanics/chapter-3/lubrificazione-cilindro-in-sezione.png)
+![Schema della lubrificazione di pistone e cilindro in sezione](../../../assets/mechanics/chapter-3/lubrificazione-cilindro-in-sezione.jpg)
 *Sezione schematica del cilindro*
 
 La lubrificazione non è però identica in tutte le condizioni. In alcune situazioni il film d'olio riesce a separare completamente le superfici; in altre, soprattutto durante l'avviamento o in presenza di carichi elevati, può verificarsi un contatto parziale tra le asperità. La capacità dell'olio di mantenere una protezione adeguata dipende dalla viscosità, dalla temperatura, dalla pressione e dalle caratteristiche del sistema di lubrificazione.

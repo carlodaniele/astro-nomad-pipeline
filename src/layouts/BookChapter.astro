@@ -7,6 +7,7 @@ import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import ImageLightbox from '../components/ImageLightbox.astro';
 import PageHero from '../components/PageHero.astro';
+import ReaderBookmarks from '../components/ReaderBookmarks.astro';
 
 type ChapterLink = {
 	title: string;
@@ -46,12 +47,55 @@ const {
 				margin: 0;
 				padding: 0;
 			}
+			.chapter-navigation-top {
+				position: sticky;
+				top: calc(3.7em + 4px);
+				z-index: 40;
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				align-items: center;
+				padding: 0.35em max(1em, calc((100% - 760px) / 2));
+				border-bottom: 1px solid rgb(var(--gray-light));
+				background: #f7f6f1;
+				font-size: inherit;
+			}
+			.chapter-navigation-top a {
+				padding: 0.35em;
+				color: #26362f;
+				font-size: 0.8em;
+				text-decoration: none;
+			}
+			.chapter-navigation-top a:hover {
+				text-decoration: underline;
+			}
+			.chapter-navigation-top a:focus-visible {
+				outline: 2px solid currentColor;
+				outline-offset: 2px;
+			}
+			.chapter-navigation-top .chapter-index {
+				grid-column: 2;
+				text-align: center;
+			}
+			.chapter-navigation-top .chapter-next {
+				grid-column: 3;
+				text-align: right;
+			}
 			.prose {
 				width: 760px;
 				max-width: calc(100% - 2em);
 				margin: auto;
 				padding: 1em;
 				color: rgb(var(--gray-dark));
+			}
+			.prose :global(table) {
+				border-collapse: collapse;
+				margin-bottom: 1.5em;
+			}
+			.prose :global(th),
+			.prose :global(td) {
+				padding: 0.5em 0.75em;
+				border: 1px solid #b7794a;
+				background-color: #fff4df;
 			}
 			.prose :global(.formula-box) {
 				margin: 2em 0;
@@ -102,6 +146,11 @@ const {
 				margin-left: auto;
 				text-align: right;
 			}
+			@media (max-width: 720px) {
+				.chapter-navigation-top {
+					display: none;
+				}
+			}
 			@media (max-width: 600px) {
 				.chapter-navigation {
 					gap: 1em;
@@ -124,6 +173,19 @@ const {
 					Parte {part} · Capitolo {chapter}
 				</PageHero>
 			)}
+			<nav class="chapter-navigation-top" aria-label="Navigazione capitoli in alto">
+				{previous && (
+					<a href={previous.url} aria-label={`Capitolo precedente: ${previous.title}`}>
+						← Precedente
+					</a>
+				)}
+				<a class="chapter-index" href="/mechanics/adventure-motorcycles/">Indice</a>
+				{next && (
+					<a class="chapter-next" href={next.url} aria-label={`Capitolo successivo: ${next.title}`}>
+						Successivo →
+					</a>
+				)}
+			</nav>
 			<article class="prose">
 				{!heroImage && (
 					<header class="chapter-header">
@@ -156,6 +218,7 @@ const {
 				<AiDisclaimer />
 			</article>
 		</main>
+		<ReaderBookmarks pagePath={Astro.url.pathname} pageTitle={title} />
 		<ImageLightbox />
 		<Footer />
 	</body>

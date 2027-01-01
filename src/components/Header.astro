@@ -8,10 +8,10 @@ import HeaderLink from './HeaderLink.astro';
 		<h2><a href="/">{SITE_TITLE}</a></h2>
 		<div class="internal-links">
 						<HeaderLink href="/">Home</HeaderLink>
-						<HeaderLink href="/blog">Blog</HeaderLink>
-						<HeaderLink href="/journeys">Journeys</HeaderLink>
-						<HeaderLink href="/mechanics/adventure-motorcycles">Mechanics</HeaderLink>
-						<HeaderLink href="/about">About</HeaderLink>
+						<HeaderLink href="/blog" class="blog">Blog</HeaderLink>
+						<HeaderLink href="/journeys" class="journeys">Journeys</HeaderLink>
+						<HeaderLink href="/mechanics/adventure-motorcycles" class="mechanics">Mechanics</HeaderLink>
+						<HeaderLink href="/about" class="about">About</HeaderLink>
 		</div>
 		<div class="social-links">
 			<a href="https://m.webtoo.ls/@astro" target="_blank">
@@ -76,6 +76,18 @@ import HeaderLink from './HeaderLink.astro';
 	nav a.active {
 		text-decoration: none;
 		border-bottom-color: var(--accent);
+	}
+	nav a.active.blog {
+		border-bottom-color: #a03d55;
+	}
+	nav a.active.journeys {
+		border-bottom-color: #17757b;
+	}
+	nav a.active.mechanics {
+		border-bottom-color: #b7794a;
+	}
+	nav a.active.about {
+		border-bottom-color: #70469a;
 	}
 	.social-links,
 	.social-links a {

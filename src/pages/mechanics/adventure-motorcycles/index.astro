@@ -1,8 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
+import headerImage from '../../../assets/mechanics/chapter-2/chapter-2.jpeg';
 import BaseHead from '../../../components/BaseHead.astro';
 import Footer from '../../../components/Footer.astro';
 import Header from '../../../components/Header.astro';
+import PageHero from '../../../components/PageHero.astro';
 import { SITE_TITLE } from '../../../consts';
 
 const chapters = (await getCollection('mechanics'))
@@ -29,30 +31,65 @@ const parts = [...new Set(chapters.map((chapter) => chapter.data.part))].sort(
 	<body>
 		<Header />
 		<main>
-			<h1>La meccanica delle moto Adventure</h1>
-			<p>
-				Una guida per conoscere la propria motocicletta,
-				comprenderne il funzionamento e prepararla ad affrontare
-				viaggi e percorsi impegnativi.
-			</p>
-
-			{parts.map((part) => (
-				<section>
-					<h2>Parte {part}</h2>
-					<ol>
-						{chapters
-							.filter((chapter) => chapter.data.part === part)
-							.map((chapter) => (
-								<li>
-									<a href={`/mechanics/${chapter.id}/`}>
-										{chapter.data.title}
-									</a>
-								</li>
-							))}
-					</ol>
-				</section>
-			))}
+			<PageHero
+				image={headerImage}
+				imageAlt="Un meccanico lavora su una moto Adventure in officina"
+				imagePosition="center 58%"
+				title="La meccanica delle moto Adventure"
+				description="Una guida per conoscere la propria motocicletta, comprenderne il funzionamento e prepararla ad affrontare viaggi e percorsi impegnativi."
+				viewportHeight
+			>
+				Una guida per motociclisti
+				<a slot="action" href="#capitoli">Scopri i capitoli <span aria-hidden="true">↓</span></a>
+			</PageHero>
+			<div class="chapter-index" id="capitoli">
+				{parts.map((part) => (
+					<section>
+						<h2>Parte {part}</h2>
+						<ol>
+							{chapters
+								.filter((chapter) => chapter.data.part === part)
+								.map((chapter) => (
+									<li>
+										<a href={`/mechanics/${chapter.id}/`}>
+											{chapter.data.title}
+										</a>
+									</li>
+								))}
+						</ol>
+					</section>
+				))}
+			</div>
 		</main>
 		<Footer />
 	</body>
 </html>
+
+<style>
+	:global(html) {
+		scroll-behavior: smooth;
+	}
+	main {
+		width: 100%;
+		max-width: none;
+		margin: 0;
+		padding: 0;
+	}
+	.chapter-index {
+		width: 720px;
+		max-width: calc(100% - 2em);
+		margin: auto;
+		padding: 3em 1em;
+		scroll-margin-top: 5rem;
+	}
+	@media (max-width: 720px) {
+		.chapter-index {
+			padding-block: 1em;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		:global(html) {
+			scroll-behavior: auto;
+		}
+	}
+</style>

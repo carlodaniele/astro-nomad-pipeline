@@ -121,3 +121,11 @@ Ogni modello nasce da una scelta precisa del costruttore, che decide quali carat
 La destinazione d'uso deve guidare anche la scelta degli accessori e delle modifiche. Un serbatoio supplementare può essere utile in un viaggio in regioni isolate, ma aggiunge peso e ingombro. Le protezioni del motore possono limitare i danni in caso di urto con pietre, ma devono essere compatibili con il telaio e con i punti di fissaggio previsti. Un set di valigie rigide è pratico nei viaggi stradali, mentre un bagaglio morbido può risultare più adatto in alcuni percorsi fuoristrada.
 
 Conoscere questi compromessi è più utile che cercare la moto perfetta. Permette di capire quali caratteristiche servono davvero e quali, invece, rispondono a esigenze che probabilmente non si presenteranno durante i propri viaggi. È da questa consapevolezza che partiremo per approfondire la meccanica delle bicilindriche Adventure: capire come sono costruite, quali soluzioni adottano e che cosa comportano nella guida e nella manutenzione.
+
+### Per approfondire
+
+- Yamaha Motor, [Yamaha XT500](https://www.yamaha-motor.eu/gb/en/about-us/our-history/iconic-eu-products/1970/1976-xt500/), modello del 1976.
+- Dakar, [Historical](https://www.dakar.com/en/historical), archivio storico della competizione.
+- Yamaha Motor, [Yamaha XT600 Ténéré](https://www.yamaha-motor.eu/cy/en/about-us/our-history/iconic-eu-products/1980/1983-xt600-tenere/), modello del 1983.
+- BMW Group PressClub, [BMW GS: 30th anniversary edition](https://www.press.bmwgroup.com/italy/article/detail/T0080338IT/bmw-gs-%E2%80%9C30th-anniversary-edition%E2%80%9D?language=it), informazioni sulla storia della famiglia GS.
+- Honda Global, [Africa Twin 1988](https://global.honda/en/AfricaTwin/models/1988_africatwin/), storia del modello XRV650.

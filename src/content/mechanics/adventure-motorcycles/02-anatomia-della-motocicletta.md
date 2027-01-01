@@ -17,7 +17,7 @@ Conoscere la posizione e la funzione dei principali componenti è il primo passo
 
 Per rendere più concreta questa panoramica utilizzeremo come riferimento la Yamaha Ténéré 700 World Raid del 2023. Le sue caratteristiche e la disposizione dei componenti sono documentate nella [scheda tecnica ufficiale Yamaha](https://cdn2.yamaha-motor.eu/prod/product-assets/2023/XTZ700D/Factsheets/2023-XTZ700D_en.pdf).
 
-![Anatomia della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-anatomy-infographic.png)
+![Anatomia della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-anatomy-infographic.jpg)
 *Infografica dei principali componenti della Yamaha Ténéré 700 World Raid 2023.*
 
 ## 2.1 Il motore, l'aspirazione, lo scarico e il raffreddamento
@@ -26,28 +26,28 @@ Il motore occupa generalmente la parte centrale e inferiore della motocicletta. 
 
 Sulla Ténéré 700 World Raid il motore è un **bicilindrico parallelo da 689 cm³**. La sua struttura è facilmente riconoscibile osservando la moto lateralmente: la testata si trova nella parte superiore, mentre il basamento costituisce il corpo inferiore del gruppo. Da quest'ultimo escono gli elementi collegati alla trasmissione e si sviluppano i collegamenti con gli altri organi meccanici.
 
-![Anatomia del motore CP2 della Yamaha Ténéré 700](../../../assets/mechanics/chapter-2/t7-cp2-engine-anatomy-infographic.png)
+![Anatomia del motore CP2 della Yamaha Ténéré 700](../../../assets/mechanics/chapter-2/t7-cp2-engine-anatomy-infographic.jpg)
 *Infografica dei principali componenti del motore CP2 della Yamaha Ténéré 700.*
 
 Il motore, tuttavia, non è un componente isolato. Per funzionare ha bisogno di diversi sistemi ausiliari, alcuni dei quali sono visibili dall'esterno.
 
 **Il sistema di aspirazione** porta l'aria dall'ambiente esterno fino ai cilindri. Il suo percorso comprende una presa d'aria, un filtro e una serie di condotti. L'aria viene raccolta e convogliata verso l'airbox, il contenitore nel quale si trova il filtro, e successivamente raggiunge il motore attraverso i corpi farfallati.
 
-![Sistema di aspirazione della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-intake-system-infographic.png)
+![Sistema di aspirazione della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-intake-system-infographic.jpg)
 *Infografica del sistema di aspirazione della Yamaha Ténéré 700 World Raid 2023.*
 
 Sulla Ténéré World Raid l'airbox è progettato anche in funzione dell'impiego fuoristradistico. La presenza di polvere e sabbia rende infatti particolarmente importante impedire che le particelle entrino nel motore. Il filtro dell'aria è quindi un elemento da conoscere e controllare, soprattutto quando si viaggia su piste sterrate.
 
 **Il sistema di scarico** svolge il percorso opposto: raccoglie i gas prodotti dalla combustione e li convoglia verso l'esterno. È composto da collettori, che partono dalla testata, e da uno o più elementi di scarico, tra cui il silenziatore. Quest'ultimo contribuisce a contenere il rumore e, insieme agli altri elementi dell'impianto, partecipa alla gestione dei gas di scarico.
 
-![Sistema di scarico della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-sistema-di-scarico.png)
+![Sistema di scarico della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-sistema-di-scarico.jpg)
 *Infografica del sistema di scarico della Yamaha Ténéré 700 World Raid 2023.*
 
 Sulla Ténéré 700 World Raid i collettori scendono dalla zona anteriore del motore e si raccordano al resto dell'impianto. Il silenziatore è collocato sul lato destro della moto, in posizione relativamente alta rispetto alla parte inferiore del telaio.
 
 **Il sistema di raffreddamento** ha il compito di controllare la temperatura del motore. Nelle moto raffreddate a liquido, come la Ténéré, comprende un radiatore, una pompa, un termostato, tubazioni e un ventilatore elettrico. Il radiatore è generalmente collocato nella parte anteriore, dove può ricevere il flusso d'aria generato dal movimento della moto.
 
-![Sistema di raffreddamento della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-cooling-system-infographic.png)
+![Sistema di raffreddamento della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-cooling-system-infographic.jpg)
 *Infografica del sistema di raffreddamento della Yamaha Ténéré 700 World Raid 2023.*
 
 Osservando la Ténéré frontalmente si riconosce il radiatore dietro la griglia di protezione, nella zona compresa tra i fianchi della carrozzeria e la parte anteriore del motore. Le tubazioni collegano il radiatore al circuito interno del motore, mentre la ventola interviene quando il flusso d'aria naturale non è sufficiente a smaltire il calore.
@@ -62,7 +62,7 @@ La potenza prodotta dal motore deve raggiungere la ruota posteriore. A occuparsi
 
 Il primo elemento che il motociclista incontra è **la frizione**, comandata dalla leva posta sul lato sinistro del manubrio. Il suo gruppo meccanico si trova normalmente all'interno del carter motore, quindi non è direttamente visibile. La leva, il relativo cavo o circuito idraulico e il meccanismo di comando sono invece riconoscibili dall'esterno.
 
-![Trasmissione finale a catena della Yamaha Ténéré 700 World Raid](../../../assets/mechanics/chapter-2/t7-trasmissione-finale-a-catena.png)
+![Trasmissione finale a catena della Yamaha Ténéré 700 World Raid](../../../assets/mechanics/chapter-2/t7-trasmissione-finale-a-catena.jpg)
 *Schema della trasmissione finale a catena della Yamaha Ténéré 700 World Raid.*
 
 Dietro la frizione si trova **il cambio**, integrato nel gruppo motore. Nelle motociclette moderne è generalmente un cambio sequenziale, comandato attraverso la pedalina sul lato sinistro. Il pilota utilizza il piede per selezionare le marce, mentre la leva della frizione permette di gestire il collegamento tra motore e trasmissione durante le cambiate e le partenze.
@@ -87,7 +87,7 @@ Non tutte le moto utilizzano lo stesso tipo di telaio. Le soluzioni costruttive 
 
 La Ténéré 700 World Raid 2023 utilizza un telaio a doppia culla in acciaio. La struttura circonda il motore e lo sostiene attraverso appositi punti di fissaggio. La sua forma è riconoscibile osservando la moto senza le principali coperture laterali: i tubi costituiscono una parte importante della struttura che collega la zona anteriore a quella centrale.
 
-![Telaio e ciclistica della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-telaio-e-ciclistica.png)
+![Telaio e ciclistica della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-telaio-e-ciclistica.jpg)
 *Infografica del telaio e della ciclistica della Yamaha Ténéré 700 World Raid 2023.*
 
 Nella parte posteriore si trova il **telaietto**, una struttura collegata al telaio principale che sostiene elementi come la sella, le parti posteriori della carrozzeria e, a seconda del progetto, alcuni componenti destinati al trasporto dei bagagli. La sua costruzione e la sua capacità di carico variano da modello a modello.
@@ -112,7 +112,7 @@ Telaio, telaietto, forcellone, sterzo e sospensioni costituiscono la struttura p
 
 Le ruote rappresentano il collegamento fisico tra la motocicletta e il terreno. Sostengono il peso del mezzo e del suo carico, trasmettono le forze di accelerazione e frenata e devono garantire aderenza sulle superfici più diverse.
 
-![Ruote, freni e impianto elettrico della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-ruote-freni-impiano-elettrico.png)
+![Ruote, freni e impianto elettrico della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-ruote-freni-impiano-elettrico.jpg)
 *Infografica delle ruote, dei freni e dell'impianto elettrico della Yamaha Ténéré 700 World Raid 2023.*
 
 Una ruota è composta da diversi elementi: mozzo, cerchio, raggi quando presenti e pneumatico. Il mozzo è la parte centrale, collegata alla forcella anteriormente e al forcellone posteriormente attraverso i rispettivi perni. Il cerchio costituisce la struttura circolare sulla quale viene montato lo pneumatico.
@@ -127,7 +127,7 @@ Sulla World Raid 2023 la scheda tecnica Yamaha indica una misura **90/90-21 all'
 
 **L'impianto frenante** permette di ridurre la velocità e arrestare la motocicletta. Nelle moto moderne è generalmente idraulico e comprende una pompa, tubazioni, pinze, pastiglie e dischi. Il pilota agisce sulla leva anteriore, posta sul lato destro del manubrio, e sul pedale del freno posteriore, collocato sul lato destro della moto.
 
-![Impianto frenante della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-impianto-frenante.png)
+![Impianto frenante della Yamaha Ténéré 700 World Raid 2023](../../../assets/mechanics/chapter-2/t7-impianto-frenante.jpg)
 *Infografica dell'impianto frenante della Yamaha Ténéré 700 World Raid 2023.*
 
 I dischi sono fissati alle ruote e ruotano insieme a esse. Le pinze, invece, sono collegate alla forcella anteriormente e al supporto del forcellone posteriormente. Quando il pilota aziona il freno, le pastiglie vengono premute contro i dischi e generano l'attrito necessario a rallentare la rotazione.
@@ -191,3 +191,8 @@ Anche la manutenzione segue questa logica. Alcuni controlli riguardano un singol
 La motocicletta va quindi considerata come un insieme di sistemi collegati tra loro. Il motore produce il movimento, la trasmissione lo porta alla ruota, la ciclistica sostiene e guida il veicolo, le sospensioni mantengono il contatto con il terreno, i freni ne controllano la velocità e l'impianto elettrico alimenta e coordina numerose funzioni.
 
 Questa panoramica permette di riconoscere le principali parti di una Adventure e di capire come sono organizzate. Nei prossimi capitoli entreremo progressivamente nel funzionamento dei singoli sistemi, partendo dai principi fondamentali della meccanica e arrivando poi alle caratteristiche specifiche del motore bicilindrico.
+
+### Per approfondire
+
+- Yamaha Motor, [scheda tecnica della Ténéré 700 World Raid 2023](https://cdn2.yamaha-motor.eu/prod/product-assets/2023/XTZ700D/Factsheets/2023-XTZ700D_en.pdf), dati su motore, trasmissione e ruote.
+- Yamaha Motor, [documentazione della World Raid](https://cdn2.yamaha-motor.eu/prod/product-assets/2023/XTZ700D/Factsheets/2023-XTZ700D_en-GB.pdf), configurazione dei serbatoi e capacità di carburante.

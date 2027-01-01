@@ -1,0 +1,390 @@
+---
+type Props = {
+	pagePath: string;
+	pageTitle: string;
+};
+
+const { pagePath, pageTitle } = Astro.props;
+---
+
+<details
+	class="reader-bookmarks"
+	data-reader-bookmarks
+	data-page-path={pagePath}
+	data-page-title={pageTitle}
+>
+	<summary>
+		Segnalibri
+		<span class="bookmark-count" data-bookmark-count>0</span>
+	</summary>
+	<section class="bookmark-panel" aria-label="I tuoi segnalibri">
+		<h2>I tuoi segnalibri</h2>
+		<p class="bookmark-storage-note">Sono salvati solo in questo browser.</p>
+		<button class="add-bookmark" type="button" data-add-bookmark>
+			Segna la sezione corrente
+		</button>
+		<p class="bookmark-status" data-bookmark-status role="status" aria-live="polite"></p>
+		<p class="bookmark-empty" data-bookmark-empty>Nessun segnalibro salvato.</p>
+		<ul class="bookmark-list" data-bookmark-list></ul>
+	</section>
+</details>
+
+<script>
+	import {
+		getReaderItems,
+		removeReaderItem,
+		saveBookmark,
+		type ReaderItem,
+	} from '../utils/reader-items';
+
+	const maxBookmarkLabelLength = 32;
+	const container = document.querySelector<HTMLElement>('[data-reader-bookmarks]');
+	const list = container?.querySelector<HTMLUListElement>('[data-bookmark-list]');
+	const count = container?.querySelector<HTMLElement>('[data-bookmark-count]');
+	const emptyMessage = container?.querySelector<HTMLElement>('[data-bookmark-empty]');
+	const status = container?.querySelector<HTMLElement>('[data-bookmark-status]');
+	const addButton = container?.querySelector<HTMLButtonElement>('[data-add-bookmark]');
+
+	function showStorageError(error: unknown): void {
+		console.error('Impossibile aggiornare i segnalibri di lettura.', error);
+		if (status) {
+			status.textContent =
+				'Non è stato possibile accedere ai segnalibri salvati in questo browser.';
+		}
+	}
+
+	function getItems(): ReaderItem[] {
+		return getReaderItems().sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+	}
+
+	function createRemoveIcon(): SVGSVGElement {
+		const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+		svg.setAttribute('viewBox', '0 0 24 24');
+		svg.setAttribute('aria-hidden', 'true');
+		svg.setAttribute('focusable', 'false');
+
+		const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+		path.setAttribute(
+			'd',
+			'M4 7h16M9 7V4h6v3m-9 0 1 13h10l1-13M10 11v5m4-5v5',
+		);
+		path.setAttribute('fill', 'none');
+		path.setAttribute('stroke', 'currentColor');
+		path.setAttribute('stroke-linecap', 'round');
+		path.setAttribute('stroke-linejoin', 'round');
+		path.setAttribute('stroke-width', '1.8');
+		svg.append(path);
+
+		return svg;
+	}
+
+	function renderItems(): void {
+		if (!list || !count || !emptyMessage) {
+			return;
+		}
+
+		const items = getItems();
+		count.textContent = String(items.length);
+		emptyMessage.hidden = items.length > 0;
+		list.replaceChildren();
+
+		for (const item of items) {
+			const listItem = document.createElement('li');
+			const row = document.createElement('div');
+			row.className = 'bookmark-row';
+			const link = document.createElement('a');
+			link.href = `${item.pagePath}#${encodeURIComponent(item.anchor.sectionId)}`;
+			const fullLabel = item.anchor.sectionTitle;
+			link.textContent =
+				fullLabel.length > maxBookmarkLabelLength
+					? `${fullLabel.slice(0, maxBookmarkLabelLength - 3).trimEnd()}...`
+					: fullLabel;
+			link.title = fullLabel;
+			link.setAttribute('aria-label', fullLabel);
+			row.append(link);
+
+			const removeButton = document.createElement('button');
+			removeButton.type = 'button';
+			removeButton.dataset.removeId = item.id;
+			removeButton.className = 'bookmark-remove';
+			const itemType = item.kind === 'annotation' ? "l'annotazione" : 'il segnalibro';
+			removeButton.setAttribute(
+				'aria-label',
+				`Rimuovi ${itemType}: ${item.anchor.sectionTitle}`,
+			);
+			removeButton.title = `Rimuovi ${itemType}`;
+			removeButton.append(createRemoveIcon());
+			row.append(removeButton);
+			listItem.append(row);
+			if (item.kind === 'annotation') {
+				const note = document.createElement('p');
+				note.textContent = item.note;
+				listItem.append(note);
+			}
+			list.append(listItem);
+		}
+	}
+
+	function getCurrentSection(): HTMLElement | undefined {
+		const headings = Array.from(
+			document.querySelectorAll<HTMLElement>('.prose h2[id], .prose h3[id], .prose h4[id]'),
+		);
+		if (headings.length === 0) {
+			return undefined;
+		}
+
+		const navigationBottom =
+			document.querySelector('.chapter-navigation-top')?.getBoundingClientRect().bottom ?? 0;
+		const threshold = Math.max(navigationBottom, 0) + 24;
+		let currentSection = headings[0];
+
+		for (const heading of headings) {
+			if (heading.getBoundingClientRect().top > threshold) {
+				break;
+			}
+			currentSection = heading;
+		}
+
+		return currentSection;
+	}
+
+	addButton?.addEventListener('click', () => {
+		const section = getCurrentSection();
+		const currentPagePath = container?.dataset.pagePath;
+		const currentPageTitle = container?.dataset.pageTitle;
+
+		if (!section?.id || !currentPagePath || !currentPageTitle) {
+			if (status) {
+				status.textContent = 'Non è stato possibile individuare la sezione corrente.';
+			}
+			return;
+		}
+
+		try {
+			const items = getReaderItems();
+			const alreadySaved = items.some(
+				(item) =>
+					item.kind === 'bookmark' &&
+					item.pagePath === currentPagePath &&
+					item.anchor.sectionId === section.id,
+			);
+
+			if (alreadySaved) {
+				if (status) {
+					status.textContent = 'Questa sezione è già tra i tuoi segnalibri.';
+				}
+				return;
+			}
+
+			saveBookmark({
+				pagePath: currentPagePath,
+				pageTitle: currentPageTitle,
+				anchor: {
+					sectionId: section.id,
+					sectionTitle: section.textContent?.trim() ?? section.id,
+				},
+			});
+			renderItems();
+			if (status) {
+				status.textContent = `Segnalibro aggiunto: ${section.textContent?.trim() ?? section.id}.`;
+			}
+		} catch (error) {
+			showStorageError(error);
+		}
+	});
+
+	list?.addEventListener('click', (event) => {
+		const target = event.target;
+		if (!(target instanceof Element)) {
+			return;
+		}
+
+		const removeButton = target.closest<HTMLButtonElement>('[data-remove-id]');
+		const itemId = removeButton?.dataset.removeId;
+		if (!itemId) {
+			return;
+		}
+
+		try {
+			removeReaderItem(itemId);
+			renderItems();
+			if (status) {
+				status.textContent = 'Segnalibro rimosso.';
+			}
+		} catch (error) {
+			showStorageError(error);
+		}
+	});
+
+	try {
+		renderItems();
+	} catch (error) {
+		showStorageError(error);
+	}
+</script>
+
+<style>
+	.reader-bookmarks {
+		position: fixed;
+		right: 1rem;
+		bottom: 1rem;
+		z-index: 60;
+		font-size: 0.8rem;
+	}
+
+	.reader-bookmarks summary {
+		display: flex;
+		align-items: center;
+		gap: 0.5em;
+		padding: 0.65em 1em;
+		border-radius: 999px;
+		background: #26362f;
+		box-shadow: 0 2px 8px rgb(0 0 0 / 20%);
+		color: #fff;
+		cursor: pointer;
+		list-style: none;
+	}
+
+	.reader-bookmarks summary::-webkit-details-marker {
+		display: none;
+	}
+
+	.reader-bookmarks summary:focus-visible,
+	.bookmark-panel button:focus-visible,
+	.bookmark-panel a:focus-visible {
+		outline: 2px solid #b7794a;
+		outline-offset: 3px;
+	}
+
+	.bookmark-count {
+		display: inline-grid;
+		min-width: 1.5em;
+		height: 1.5em;
+		place-items: center;
+		border-radius: 50%;
+		background: #fff4df;
+		color: #26362f;
+		font-size: 0.85em;
+	}
+
+	.bookmark-panel {
+		position: absolute;
+		right: 0;
+		bottom: calc(100% + 0.75rem);
+		width: min(24rem, calc(100vw - 2rem));
+		max-height: min(70vh, 36rem);
+		overflow: auto;
+		padding: 1rem;
+		border: 1px solid #b7794a;
+		border-radius: 10px;
+		background: #fff4df;
+		box-shadow: 0 4px 20px rgb(0 0 0 / 18%);
+		color: #26362f;
+	}
+
+	.bookmark-panel h2 {
+		margin: 0 0 0.4em;
+		font-size: 1.25em;
+	}
+
+	.bookmark-storage-note,
+	.bookmark-status {
+		margin: 0 0 0.75em;
+		font-size: 0.9em;
+	}
+
+	.add-bookmark {
+		padding: 0.45em 0.7em;
+		border: 1px solid #b7794a;
+		border-radius: 5px;
+		background: #fff;
+		color: #26362f;
+		cursor: pointer;
+		font: inherit;
+	}
+
+	.add-bookmark {
+		margin-bottom: 0.75em;
+	}
+
+	.bookmark-list {
+		display: grid;
+		gap: 0.75em;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	:global(.bookmark-list li) {
+		position: relative;
+		padding: 0.75em 0 0 1.1em;
+		border-top: 1px solid #b7794a;
+	}
+
+	:global(.bookmark-list li::before) {
+		position: absolute;
+		top: calc(0.75em + 1.125rem);
+		left: 0.15em;
+		width: 0.35em;
+		height: 0.35em;
+		border-radius: 50%;
+		background: #b7794a;
+		content: '';
+		transform: translateY(-50%);
+	}
+
+	:global(.bookmark-row) {
+		display: flex;
+		align-items: center;
+		gap: 0.5em;
+	}
+
+	:global(.bookmark-list a) {
+		min-width: 0;
+		overflow: hidden;
+		flex: 1;
+		white-space: nowrap;
+		text-overflow: ellipsis;
+		color: #26362f;
+		font-weight: 700;
+	}
+
+	:global(.bookmark-remove) {
+		display: grid;
+		flex: 0 0 auto;
+		width: 2.25rem;
+		height: 2.25rem;
+		place-items: center;
+		padding: 0.35em;
+		border: 1px solid #b7794a;
+		border-radius: 5px;
+		background: #fff;
+		color: #26362f;
+		cursor: pointer;
+	}
+
+	:global(.bookmark-remove svg) {
+		width: 1.1rem;
+		height: 1.1rem;
+	}
+
+	:global(.bookmark-list li > p) {
+		margin: 0.4em 0 0;
+	}
+
+	@media (max-width: 600px) {
+		.reader-bookmarks {
+			right: 0.5rem;
+			bottom: 0.5rem;
+		}
+
+		.bookmark-panel {
+			position: fixed;
+			right: 0.5rem;
+			bottom: 4rem;
+			left: 0.5rem;
+			width: auto;
+			max-height: min(70vh, 36rem);
+		}
+	}
+</style>
