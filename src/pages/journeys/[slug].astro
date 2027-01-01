@@ -44,11 +44,13 @@ const { journey, posts } = Astro.props;
 				imageAlt={`${journey.data.title} landscape`}
 				title={journey.data.title}
 				description={journey.data.description}
+				viewportHeight
 			>
-				{journey.data.region} · {posts.length} {posts.length === 1 ? 'story' : 'stories'}
+				{`${journey.data.region} · ${posts.length} ${posts.length === 1 ? 'story' : 'stories'}`}
+				<a slot="action" href="#stories">Explore the stories <span aria-hidden="true">↓</span></a>
 			</PageHero>
 
-			<section class="stories" aria-labelledby="stories-title">
+			<section class="stories" id="stories" aria-labelledby="stories-title">
 				<div class="stories-heading">
 					<p class="eyebrow">The route, in notes</p>
 					<h2 id="stories-title">Field notes</h2>
@@ -86,6 +88,9 @@ const { journey, posts } = Astro.props;
 </html>
 
 <style>
+	:global(html) {
+		scroll-behavior: smooth;
+	}
 	:global(body) {
 		background: #f7f6f1;
 		color: #26362f;
@@ -108,6 +113,7 @@ const { journey, posts } = Astro.props;
 		width: min(1000px, calc(100% - 64px));
 		margin: 0 auto;
 		padding: 66px 0 92px;
+		scroll-margin-top: 5rem;
 	}
 	.stories-heading {
 		margin-bottom: 24px;
@@ -183,6 +189,11 @@ const { journey, posts } = Astro.props;
 		}
 		.story-image {
 			max-height: 240px;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		:global(html) {
+			scroll-behavior: auto;
 		}
 	}
 </style>
