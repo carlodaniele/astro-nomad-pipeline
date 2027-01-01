@@ -7,6 +7,12 @@
 :root {
 	--accent: #2337ff;
 	--accent-dark: #000d8a;
+	--nav-blog: #a03d55;
+	--nav-journeys: #17757b;
+	--nav-mechanics: #b7794a;
+	--nav-about: #70469a;
+	--page-background: #f1f3fb;
+	--footer-background: #e8ecf8;
 	--black: 15, 18, 25;
 	--gray: 96, 115, 159;
 	--gray-light: 229, 233, 240;
@@ -21,13 +27,32 @@ body {
 	margin: 0;
 	padding: 0;
 	text-align: left;
-	background: linear-gradient(var(--gray-gradient)) no-repeat;
-	background-size: 100% 600px;
+	background: var(--page-background);
 	word-wrap: break-word;
 	overflow-wrap: break-word;
 	color: rgb(var(--gray-dark));
 	font-size: 20px;
 	line-height: 1.7;
+}
+body:has(nav a.active.blog) {
+	--page-background: #f9edf0;
+	--footer-background: #f3dde3;
+	background: #f9edf0;
+}
+body:has(nav a.active.journeys) {
+	--page-background: #edf5f3;
+	--footer-background: #dfeeea;
+	background: #edf5f3;
+}
+body:has(nav a.active.mechanics) {
+	--page-background: #f7eee2;
+	--footer-background: #efe1d1;
+	background: #f7eee2;
+}
+body:has(nav a.active.about) {
+	--page-background: #f2edf7;
+	--footer-background: #e7ddef;
+	background: #f2edf7;
 }
 main {
 	width: 720px;

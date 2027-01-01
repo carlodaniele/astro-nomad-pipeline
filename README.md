@@ -46,6 +46,29 @@ Any static assets, like images, can be placed in the `public/` directory.
 Markdown and MDX support KaTeX formulas: use `$...$` for inline math and
 `$$` on separate lines around display math.
 
+## Article galleries
+
+Use an `.mdx` blog post to import `Gallery` and the images from `src/assets`.
+Place the component wherever the gallery should appear, for example at the end
+of the article:
+
+```mdx
+import Gallery from '../../../components/Gallery.astro';
+import firstPhoto from '../../../assets/blog/my-journey/first-photo.jpg';
+import secondPhoto from '../../../assets/blog/my-journey/second-photo.jpg';
+
+<Gallery columns={2} images={[
+  { src: firstPhoto, alt: 'Description of the first photo' },
+  { src: secondPhoto, alt: 'Description of the second photo' },
+]} />
+```
+
+Adjust the import paths to the article's location. Each thumbnail links to the
+original image and opens it in a lightbox when JavaScript is available. Use the
+buttons or left and right arrow keys to browse a gallery; Escape closes it.
+The optional `columns` attribute sets the number of desktop columns to a
+positive integer; it defaults to 3. On mobile, galleries use at most 2 columns.
+
 ## 🧞 Commands
 
 All commands are run from the root of the project, from a terminal:

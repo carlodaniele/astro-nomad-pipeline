@@ -1,21 +1,47 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
+import type { ComponentProps } from 'astro/types';
 import BlogPost from '../../layouts/BlogPost.astro';
-import { getBlogPostSlug } from '../../utils/blog';
+import { getBlogPostSlug, getBlogPostUrl } from '../../utils/blog';
 
 export async function getStaticPaths() {
-	const posts = await getCollection('blog');
-	return posts.map((post) => ({
-		params: { slug: getBlogPostSlug(post.id) },
-		props: post,
-	}));
-}
-type Props = CollectionEntry<'blog'>;
+	const [posts, journeys] = await Promise.all([getCollection('blog'), getCollection('journeys')]);
+	const journeyPosts = new Map(journeys.map((journey) => [
+		journey.id,
+		posts.filter((post) => post.data.journey === journey.id)
+			.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()),
+	]));
 
-const post = Astro.props;
+	return posts.map((post) => {
+		const journey = journeys.find((entry) => entry.id === post.data.journey);
+		const stories = journey && journeyPosts.get(journey.id);
+		const index = stories?.findIndex((story) => story.id === post.id) ?? -1;
+		const previous = index >= 0 ? stories?.[index + 1] : undefined;
+		const next = index > 0 ? stories?.[index - 1] : undefined;
+
+		return {
+			params: { slug: getBlogPostSlug(post.id) },
+			props: {
+				post,
+				journeyNavigation: journey && index >= 0 ? {
+					title: journey.data.title,
+					url: `/journeys/${journey.id}/#stories`,
+					previous: previous && { title: previous.data.title, url: getBlogPostUrl(previous.id) },
+					next: next && { title: next.data.title, url: getBlogPostUrl(next.id) },
+				} : undefined,
+			},
+		};
+	});
+}
+type Props = {
+	post: CollectionEntry<'blog'>;
+	journeyNavigation?: ComponentProps<typeof BlogPost>['journeyNavigation'];
+};
+
+const { post, journeyNavigation } = Astro.props;
 const { Content } = await render(post);
 ---
 
-<BlogPost {...post.data} heroOverlay>
+<BlogPost {...post.data} {journeyNavigation} heroOverlay>
 	<Content />
 </BlogPost>

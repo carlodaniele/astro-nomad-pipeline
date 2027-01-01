@@ -1,0 +1,62 @@
+---
+type StoryLink = { title: string; url: string };
+
+interface Props {
+	title: string;
+	url: string;
+	previous?: StoryLink;
+	next?: StoryLink;
+}
+
+const { title, url, previous, next } = Astro.props;
+---
+
+<nav class="journey-navigation" aria-label="Journey story navigation">
+	{previous && (
+		<a href={previous.url} aria-label={`Previous story: ${previous.title}`}>← Previous</a>
+	)}
+	<a class="journey-navigation-index" href={url} aria-label={`Stories in ${title}`}>Journey</a>
+	{next && (
+		<a class="journey-navigation-next" href={next.url} aria-label={`Next story: ${next.title}`}>Next →</a>
+	)}
+</nav>
+
+<style>
+	.journey-navigation {
+		position: sticky;
+		top: calc(3.7em + 4px);
+		z-index: 40;
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		align-items: center;
+		padding: 0.35em max(1em, calc((100% - 760px) / 2));
+		border-bottom: 1px solid rgb(var(--gray-light));
+		background: var(--footer-background);
+	}
+	.journey-navigation a {
+		padding: 0.35em;
+		color: #26362f;
+		font-size: 0.8em;
+		text-decoration: none;
+	}
+	.journey-navigation a:hover {
+		text-decoration: underline;
+	}
+	.journey-navigation a:focus-visible {
+		outline: 2px solid currentColor;
+		outline-offset: 2px;
+	}
+	.journey-navigation-index {
+		grid-column: 2;
+		text-align: center;
+	}
+	.journey-navigation-next {
+		grid-column: 3;
+		text-align: right;
+	}
+	@media (max-width: 720px) {
+		.journey-navigation {
+			top: 0;
+		}
+	}
+</style>
